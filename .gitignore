@@ -1,0 +1,21 @@
+# Personal study files (not for the public repo)
+personal/
+
+# Generated OCR text (run tools/ocr_papers.py to rebuild)
+ocr/
+
+# Auto-classifier output (use data/topic_tally_2024_2026.csv for hand-verified counts)
+data/topic_weights.csv
+data/topic_weights_report.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

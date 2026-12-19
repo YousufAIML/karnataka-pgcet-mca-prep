@@ -1,0 +1,67 @@
+{
+  "2022": {
+    "parsed": 80,
+    "missing": [],
+    "counts": {
+      "GK": 14,
+      "ENGLISH": 3,
+      "QUANT": 8,
+      "REASONING": 7,
+      "MATH": 30,
+      "COMPUTER": 9,
+      "OTHER": 9
+    }
+  },
+  "2023": {
+    "parsed": 80,
+    "missing": [],
+    "counts": {
+      "MATH": 30,
+      "OTHER": 4,
+      "COMPUTER": 12,
+      "GK": 16,
+      "REASONING": 7,
+      "QUANT": 6,
+      "ENGLISH": 5
+    }
+  },
+  "2024": {
+    "parsed": 100,
+    "missing": [],
+    "counts": {
+      "COMPUTER": 14,
+      "QUANT": 17,
+      "MATH": 27,
+      "ENGLISH": 17,
+      "OTHER": 5,
+      "GK": 14,
+      "REASONING": 6
+    }
+  },
+  "2025": {
+    "parsed": 100,
+    "missing": [],
+    "counts": {
+      "MATH": 28,
+      "QUANT": 20,
+      "REASONING": 14,
+      "OTHER": 2,
+      "COMPUTER": 15,
+      "ENGLISH": 15,
+      "GK": 6
+    }
+  },
+  "2026": {
+    "parsed": 100,
+    "missing": [],
+    "counts": {
+      "MATH": 37,
+      "QUANT": 17,
+      "ENGLISH": 11,
+      "OTHER": 2,
+      "GK": 15,
+      "COMPUTER": 12,
+      "REASONING": 6
+    }
+  }
+}
