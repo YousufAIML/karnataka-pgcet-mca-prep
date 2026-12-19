@@ -208,12 +208,14 @@ If you are 10+ points below the band after a stage, spend 20% of the next stage'
 
 ### If you have 4 weeks
 
+Four blocks of about 7 days each.
+
 | Block | Focus | Task |
 |---|---|---|
-| Week 1 | Diagnostic + number systems + fundamentals + arithmetic core + vocabulary | 2024 paper timed (diagnostic) |
-| Week 2 | Coordinate geometry + algebra + trig + probability + reasoning core | 2022 sections; 2025 paper timed |
-| Week 3 | OS + DBMS/security + GA business/health + English grammar | 2023 paper timed |
-| Week 4 | Mocks + error repair + formula sheet | 2026 paper timed; redo all errors |
+| 1 | Diagnostic + number systems + fundamentals + arithmetic core + vocabulary | 2024 paper timed (diagnostic) |
+| 2 | Coordinate geometry + algebra + trig + probability + reasoning core | 2022 sections; 2025 paper timed |
+| 3 | OS + DBMS/security + GA business/health + English grammar | 2023 paper timed |
+| 4 | Mocks + error repair + formula sheet | 2026 paper timed; redo all errors |
 
 Target in 4 weeks: **65–75**.
 
