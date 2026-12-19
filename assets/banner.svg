@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Karnataka PGCET MCA — Prep Kit</title>
+  <desc id="bannerDesc">Data-first study kit built from 2022 to 2026 papers: 100 questions, 100 marks, 120 minutes, no negative marking, five real papers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+
+  <circle cx="1130" cy="72" r="190" fill="#ffffff" opacity="0.05"/>
+  <circle cx="1130" cy="72" r="118" fill="#ffffff" opacity="0.06"/>
+  <circle cx="1130" cy="72" r="52" fill="url(#accent)" opacity="0.9"/>
+  <circle cx="1038" cy="312" r="26" fill="#38bdf8" opacity="0.35"/>
+  <circle cx="1210" cy="286" r="58" fill="#fb7185" opacity="0.18"/>
+
+  <text x="64" y="74" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#fbbf24">DATA-FIRST · 2022–2026 PAPERS</text>
+  <text x="64" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">Karnataka PGCET MCA</text>
+  <text x="64" y="204" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" fill="url(#accent)">Prep Kit</text>
+  <text x="64" y="242" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="500" fill="#c7d2fe">Real papers → real topic weights → a plan you can pause and resume.</text>
+
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc" text-anchor="middle">
+    <rect x="64" y="274" width="182" height="46" rx="23" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="155" y="304">100 Questions</text>
+
+    <rect x="260" y="274" width="142" height="46" rx="23" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="331" y="304">100 Marks</text>
+
+    <rect x="416" y="274" width="164" height="46" rx="23" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="498" y="304">120 Minutes</text>
+
+    <rect x="594" y="274" width="244" height="46" rx="23" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="716" y="304">No Negative Marking</text>
+
+    <rect x="852" y="274" width="180" height="46" rx="23" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="942" y="304">5 Real Papers</text>
+  </g>
+</svg>
