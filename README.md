@@ -32,8 +32,7 @@ A data-first prep kit for the **Karnataka PGCET MCA** exam, built from **five ye
 
 ---
 
-<a name="where-the-marks-are"></a>
-## 📊 Where the marks are
+## Where the marks are
 
 Most PGCET advice is generic. This repo counts what the papers actually ask — section by section, topic by topic — and turns it into a study plan you can start today, pause for two weeks, and resume without losing your place.
 
@@ -50,7 +49,7 @@ Most PGCET advice is generic. This repo counts what the papers actually ask — 
 
 <sub>* Shares are rounded, so the column adds to 101%. Full topic breakdown: [`docs/topic-weights.md`](docs/topic-weights.md) · raw counts: [`data/topic_tally_2024_2026.csv`](data/topic_tally_2024_2026.csv)</sub>
 
-### 💡 Three findings that change how you study
+### Three findings that change how you study
 
 | # | Finding | What to do |
 |:---:|---|---|
@@ -60,8 +59,7 @@ Most PGCET advice is generic. This repo counts what the papers actually ask — 
 
 ---
 
-<a name="exam-at-a-glance"></a>
-## 🎯 Exam at a glance
+## Exam at a glance
 
 | Item | Detail |
 |---|---|
@@ -77,8 +75,7 @@ Most PGCET advice is generic. This repo counts what the papers actually ask — 
 
 ---
 
-<a name="quick-start"></a>
-## 🚀 Quick start
+## Quick start
 
 | Step | What to do | Open |
 |:---:|---|---|
@@ -91,10 +88,9 @@ Most PGCET advice is generic. This repo counts what the papers actually ask — 
 
 ---
 
-<a name="study-plan"></a>
-## 🗺️ Study plan — progress-based, not calendar-based
+## Study plan
 
-Five stages. Each has a concrete **exit test** — move on when you pass it, not when a week ends. Life interrupts? Pause and continue from your current stage.
+**Progress-based, not calendar-based.** Five stages. Each has a concrete **exit test** — move on when you pass it, not when a week ends. Life interrupts? Pause and continue from your current stage.
 
 | Track | Total hours | Realistic pace | Target score |
 |---|---:|---|---:|
@@ -110,8 +106,7 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 
 ---
 
-<a name="whats-inside"></a>
-## 🗂️ What's inside
+## What's inside
 
 | Folder | What you get |
 |---|---|
@@ -164,8 +159,7 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 
 ---
 
-<a name="papers-and-keys"></a>
-## 📄 Papers and keys
+## Papers and keys
 
 | Year | Questions | Pattern | Paper | Key column | Key |
 |---:|---:|---|---|:---:|---|
@@ -182,8 +176,7 @@ Match the version code printed at the top-right of the paper to the same column 
 
 ---
 
-<a name="what-is-verified"></a>
-## 🔍 What is verified — and what is not
+## What is verified — and what is not
 
 | Type | In this repo | Trust level |
 |---|---|---|
@@ -199,8 +192,7 @@ Match the version code printed at the top-right of the paper to the same column 
 
 ---
 
-<a name="tools"></a>
-## 🛠️ Tools — re-run the analysis
+## Tools — re-run the analysis
 
 <details>
 <summary><b>Click to expand commands</b> — only needed if you want to re-run or extend the analysis</summary>
@@ -228,8 +220,7 @@ Requires Python 3.10+ and ~4 GB RAM for OCR. `ocr/` is generated locally and not
 
 ---
 
-<a name="contributing"></a>
-## 🤝 Contributing
+## Contributing
 
 Corrections and new-year papers are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md). Most useful:
 
@@ -239,8 +230,7 @@ Corrections and new-year papers are welcome — see [`CONTRIBUTING.md`](CONTRIBU
 
 ---
 
-<a name="disclaimer"></a>
-## ⚠️ Disclaimer
+## Disclaimer
 
 This is an unofficial study resource. It is **not affiliated with KEA** or the Government of Karnataka. Question papers and answer keys belong to KEA and are reproduced here for study and practice; see [`NOTICE.md`](NOTICE.md) for attribution and takedown contact.
 
