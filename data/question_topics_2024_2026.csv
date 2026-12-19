@@ -1,0 +1,301 @@
+﻿year,qno,section,topic
+2024,1,COMPUTER,DBMS
+2024,2,COMPUTER,Internet Web & Networks
+2024,3,COMPUTER,Computer Fundamentals
+2024,4,COMPUTER,Computer Fundamentals
+2024,5,COMPUTER,Computer Fundamentals
+2024,6,COMPUTER,Computer Fundamentals
+2024,7,COMPUTER,Computer Fundamentals
+2024,8,COMPUTER,Data Representation & Binary
+2024,9,COMPUTER,Data Representation & Binary
+2024,10,COMPUTER,Data Representation & Binary
+2024,11,COMPUTER,Data Representation & Binary
+2024,12,COMPUTER,Data Representation & Binary
+2024,13,COMPUTER,Data Representation & Binary
+2024,14,COMPUTER,Data Representation & Binary
+2024,15,COMPUTER,Data Representation & Binary
+2024,16,COMPUTER,Data Representation & Binary
+2024,17,COMPUTER,Operating Systems
+2024,18,COMPUTER,Operating Systems
+2024,19,COMPUTER,Operating Systems
+2024,20,COMPUTER,Operating Systems
+2024,21,GA,Business Finance Industry & Management
+2024,22,GA,Business Finance Industry & Management
+2024,23,GA,Culture & History
+2024,24,GA,Business Finance Industry & Management
+2024,25,GA,Business Finance Industry & Management
+2024,26,GA,Business Finance Industry & Management
+2024,27,GA,Business Finance Industry & Management
+2024,28,GA,Science & Technology
+2024,29,GA,Business Finance Industry & Management
+2024,30,GA,Culture & History
+2024,31,GA,Business Finance Industry & Management
+2024,32,GA,Business Finance Industry & Management
+2024,33,GA,Business Finance Industry & Management
+2024,34,GA,Health
+2024,35,GA,Business Finance Industry & Management
+2024,36,GA,Polity & Governance
+2024,37,GA,Health
+2024,38,GA,Business Finance Industry & Management
+2024,39,GA,Business Finance Industry & Management
+2024,40,GA,Business Finance Industry & Management
+2024,41,ENGLISH,Vocabulary
+2024,42,ENGLISH,Vocabulary
+2024,43,ENGLISH,Vocabulary
+2024,44,ENGLISH,Comprehension & ordering
+2024,45,ENGLISH,Grammar & Usage
+2024,46,ENGLISH,Grammar & Usage
+2024,47,ENGLISH,Grammar & Usage
+2024,48,ENGLISH,Grammar & Usage
+2024,49,ENGLISH,Grammar & Usage
+2024,50,ENGLISH,Grammar & Usage
+2024,51,ENGLISH,Vocabulary
+2024,52,ENGLISH,Comprehension & ordering
+2024,53,ENGLISH,Comprehension & ordering
+2024,54,ENGLISH,Comprehension & ordering
+2024,55,ENGLISH,Comprehension & ordering
+2024,56,ENGLISH,Comprehension & ordering
+2024,57,APTITUDE,Arithmetic
+2024,58,APTITUDE,Reasoning
+2024,59,APTITUDE,Reasoning
+2024,60,APTITUDE,Reasoning
+2024,61,APTITUDE,Reasoning
+2024,62,APTITUDE,Reasoning
+2024,63,APTITUDE,Reasoning
+2024,64,APTITUDE,Arithmetic
+2024,65,APTITUDE,Reasoning
+2024,66,APTITUDE,Arithmetic
+2024,67,APTITUDE,Arithmetic
+2024,68,APTITUDE,Arithmetic
+2024,69,APTITUDE,Arithmetic
+2024,70,APTITUDE,Arithmetic
+2024,71,APTITUDE,Arithmetic
+2024,72,APTITUDE,Reasoning
+2024,73,APTITUDE,Reasoning
+2024,74,APTITUDE,Arithmetic
+2024,75,APTITUDE,Arithmetic
+2024,76,MATH,Algebra & Progressions
+2024,77,MATH,Algebra & Progressions
+2024,78,MATH,Algebra & Progressions
+2024,79,MATH,Algebra & Progressions
+2024,80,MATH,Matrices & Sets
+2024,81,MATH,Coordinate Geometry
+2024,82,MATH,Coordinate Geometry
+2024,83,MATH,Coordinate Geometry
+2024,84,MATH,Coordinate Geometry
+2024,85,MATH,Commercial arithmetic
+2024,86,MATH,Boolean algebra
+2024,87,MATH,Boolean algebra
+2024,88,MATH,Boolean algebra
+2024,89,MATH,Boolean algebra
+2024,90,MATH,Boolean algebra
+2024,91,MATH,Trigonometry
+2024,92,MATH,Trigonometry
+2024,93,MATH,Trigonometry
+2024,94,MATH,Trigonometry
+2024,95,MATH,Trigonometry
+2024,96,MATH,Probability & Counting
+2024,97,MATH,Probability & Counting
+2024,98,MATH,Probability & Counting
+2024,99,MATH,Probability & Counting
+2024,100,MATH,Statistics
+2025,1,MATH,Algebra & Progressions
+2025,2,MATH,Algebra & Progressions
+2025,3,MATH,Algebra & Progressions
+2025,4,MATH,Algebra & Progressions
+2025,5,MATH,Probability & Counting
+2025,6,MATH,Coordinate Geometry
+2025,7,MATH,Matrices & Sets
+2025,8,MATH,Matrices & Sets
+2025,9,MATH,Coordinate Geometry
+2025,10,MATH,Coordinate Geometry
+2025,11,MATH,Coordinate Geometry
+2025,12,MATH,Coordinate Geometry
+2025,13,MATH,Coordinate Geometry
+2025,14,MATH,Boolean algebra
+2025,15,MATH,Boolean algebra
+2025,16,MATH,Boolean algebra
+2025,17,MATH,Trigonometry
+2025,18,MATH,Trigonometry
+2025,19,MATH,Trigonometry
+2025,20,MATH,Trigonometry
+2025,21,MATH,Probability & Counting
+2025,22,MATH,Probability & Counting
+2025,23,MATH,Statistics
+2025,24,MATH,Statistics
+2025,25,MATH,Statistics
+2025,26,COMPUTER,Security
+2025,27,COMPUTER,Boolean/Gates
+2025,28,COMPUTER,Computer Fundamentals
+2025,29,COMPUTER,Computer Fundamentals
+2025,30,COMPUTER,Computer Fundamentals
+2025,31,COMPUTER,Computer Fundamentals
+2025,32,COMPUTER,Internet Web & Networks
+2025,33,COMPUTER,DBMS
+2025,34,COMPUTER,Data Representation & Binary
+2025,35,COMPUTER,Data Representation & Binary
+2025,36,COMPUTER,Data Representation & Binary
+2025,37,COMPUTER,Data Representation & Binary
+2025,38,COMPUTER,Data Representation & Binary
+2025,39,COMPUTER,Data Representation & Binary
+2025,40,COMPUTER,Data Representation & Binary
+2025,41,COMPUTER,Data Representation & Binary
+2025,42,COMPUTER,Data Representation & Binary
+2025,43,COMPUTER,Probability (inside this block)
+2025,44,COMPUTER,Security
+2025,45,COMPUTER,Operating Systems
+2025,46,COMPUTER,Operating Systems
+2025,47,COMPUTER,Operating Systems
+2025,48,COMPUTER,Operating Systems
+2025,49,APTITUDE,Reasoning
+2025,50,APTITUDE,Reasoning
+2025,51,APTITUDE,Arithmetic
+2025,52,APTITUDE,Arithmetic
+2025,53,APTITUDE,Arithmetic
+2025,54,APTITUDE,Arithmetic
+2025,55,APTITUDE,Arithmetic
+2025,56,APTITUDE,Reasoning
+2025,57,APTITUDE,Arithmetic
+2025,58,APTITUDE,Arithmetic
+2025,59,APTITUDE,Reasoning
+2025,60,APTITUDE,Reasoning
+2025,61,APTITUDE,Reasoning
+2025,62,APTITUDE,Arithmetic
+2025,63,APTITUDE,Reasoning
+2025,64,APTITUDE,Reasoning
+2025,65,APTITUDE,Reasoning
+2025,66,APTITUDE,Arithmetic
+2025,67,GA,Business Finance Industry & Management
+2025,68,GA,Business Finance Industry & Management
+2025,69,GA,Business Finance Industry & Management
+2025,70,GA,Business Finance Industry & Management
+2025,71,GA,Business Finance Industry & Management
+2025,72,GA,Polity & Governance
+2025,73,GA,Business Finance Industry & Management
+2025,74,GA,Health
+2025,75,GA,Health
+2025,76,GA,Health
+2025,77,GA,Business Finance Industry & Management
+2025,78,GA,Health
+2025,79,GA,Culture & History
+2025,80,GA,Business Finance Industry & Management
+2025,81,GA,Health
+2025,82,GA,Business Finance Industry & Management
+2025,83,GA,Business Finance Industry & Management
+2025,84,GA,Business Finance Industry & Management
+2025,85,GA,Science & Technology
+2025,86,ENGLISH,Vocabulary
+2025,87,ENGLISH,Vocabulary
+2025,88,ENGLISH,Vocabulary
+2025,89,ENGLISH,Vocabulary
+2025,90,ENGLISH,Comprehension & ordering
+2025,91,ENGLISH,Grammar & Usage
+2025,92,ENGLISH,Grammar & Usage
+2025,93,ENGLISH,Grammar & Usage
+2025,94,ENGLISH,Grammar & Usage
+2025,95,ENGLISH,Grammar & Usage
+2025,96,ENGLISH,Comprehension & ordering
+2025,97,ENGLISH,Comprehension & ordering
+2025,98,ENGLISH,Comprehension & ordering
+2025,99,ENGLISH,Comprehension & ordering
+2025,100,ENGLISH,Vocabulary
+2026,1,MATH,Algebra & Progressions
+2026,2,MATH,Algebra & Progressions
+2026,3,MATH,Algebra & Progressions
+2026,4,MATH,Probability & Counting
+2026,5,MATH,Matrices & Sets
+2026,6,MATH,Matrices & Sets
+2026,7,MATH,Matrices & Sets
+2026,8,MATH,Algebra & Progressions
+2026,9,MATH,Coordinate Geometry
+2026,10,MATH,Coordinate Geometry
+2026,11,MATH,Coordinate Geometry
+2026,12,MATH,Coordinate Geometry
+2026,13,MATH,Coordinate Geometry
+2026,14,MATH,Coordinate Geometry
+2026,15,MATH,Coordinate Geometry
+2026,16,MATH,Boolean algebra
+2026,17,MATH,Number systems (binary)
+2026,18,MATH,Boolean algebra
+2026,19,MATH,Boolean algebra
+2026,20,MATH,Trigonometry
+2026,21,MATH,Trigonometry
+2026,22,MATH,Trigonometry
+2026,23,MATH,Trigonometry
+2026,24,MATH,Probability & Counting
+2026,25,MATH,Probability & Counting
+2026,26,MATH,Probability & Counting
+2026,27,MATH,Probability & Counting
+2026,28,MATH,Probability & Counting
+2026,29,MATH,Statistics
+2026,30,MATH,Probability & Counting
+2026,31,COMPUTER,Computer Fundamentals
+2026,32,COMPUTER,Computer Fundamentals
+2026,33,COMPUTER,Computer Fundamentals
+2026,34,COMPUTER,Computer Fundamentals
+2026,35,COMPUTER,Computer Fundamentals
+2026,36,COMPUTER,Computer Fundamentals
+2026,37,COMPUTER,Computer Fundamentals
+2026,38,COMPUTER,DBMS
+2026,39,COMPUTER,DBMS
+2026,40,COMPUTER,DBMS
+2026,41,COMPUTER,Computer Fundamentals
+2026,42,COMPUTER,Computer Fundamentals
+2026,43,COMPUTER,Internet Web & Networks
+2026,44,COMPUTER,Data Representation & Binary
+2026,45,COMPUTER,Data Representation & Binary
+2026,46,COMPUTER,Data Representation & Binary
+2026,47,COMPUTER,Data Representation & Binary
+2026,48,COMPUTER,Data Representation & Binary
+2026,49,COMPUTER,Data Representation & Binary
+2026,50,COMPUTER,Data Representation & Binary
+2026,51,COMPUTER,Data Representation & Binary
+2026,52,COMPUTER,Operating Systems
+2026,53,COMPUTER,Operating Systems
+2026,54,COMPUTER,Operating Systems
+2026,55,COMPUTER,Operating Systems
+2026,56,APTITUDE,Arithmetic
+2026,57,APTITUDE,Arithmetic
+2026,58,APTITUDE,Reasoning
+2026,59,APTITUDE,Reasoning
+2026,60,APTITUDE,Reasoning
+2026,61,APTITUDE,Arithmetic
+2026,62,APTITUDE,Reasoning
+2026,63,APTITUDE,Reasoning
+2026,64,APTITUDE,Reasoning
+2026,65,APTITUDE,Arithmetic
+2026,66,APTITUDE,Reasoning
+2026,67,APTITUDE,Arithmetic
+2026,68,APTITUDE,Reasoning
+2026,69,APTITUDE,Arithmetic
+2026,70,APTITUDE,Reasoning
+2026,71,GA,Business Finance Industry & Management
+2026,72,GA,Health
+2026,73,GA,Business Finance Industry & Management
+2026,74,GA,Business Finance Industry & Management
+2026,75,GA,Business Finance Industry & Management
+2026,76,GA,Business Finance Industry & Management
+2026,77,GA,Business Finance Industry & Management
+2026,78,GA,Business Finance Industry & Management
+2026,79,GA,Business Finance Industry & Management
+2026,80,GA,Polity & Governance
+2026,81,GA,Science & Technology
+2026,82,GA,Science & Technology
+2026,83,GA,Business Finance Industry & Management
+2026,84,GA,Polity & Governance
+2026,85,GA,Health
+2026,86,GA,Culture & History
+2026,87,GA,Culture & History
+2026,88,GA,Business Finance Industry & Management
+2026,89,GA,Business Finance Industry & Management
+2026,90,GA,Science & Technology
+2026,91,ENGLISH,Grammar & Usage
+2026,92,ENGLISH,Grammar & Usage
+2026,93,ENGLISH,Vocabulary
+2026,94,ENGLISH,Comprehension & ordering
+2026,95,ENGLISH,Comprehension & ordering
+2026,96,ENGLISH,Comprehension & ordering
+2026,97,ENGLISH,Vocabulary
+2026,98,ENGLISH,Vocabulary
+2026,99,ENGLISH,Vocabulary
+2026,100,ENGLISH,Comprehension & ordering

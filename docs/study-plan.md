@@ -73,11 +73,11 @@ These topics are mechanical and repeat every year. Together they are **~30+ mark
 | Topic | Standard hrs | What "done" means |
 |---|---:|---|
 | Number systems & data representation | 20 | Convert decimal↔binary↔octal↔hex in under 45 s; 1's/2's complement, BCD, ASCII, floating point; 15-Q drill ≥90% |
-| Computer fundamentals | 10 | Registers, memory hierarchy order, language generations, compiler vs interpreter, instruction cycle; 10-Q drill ≥80% |
-| Algebra basics | 12 | Expansions, factorization, quadratic roots, logs, indices, AP/GP, binomial; 10-Q drill ≥75% |
-| Coordinate geometry | 16 | Distance, midpoint, slope, line equations, intersection, circle, parabola, ellipse, hyperbola, tangent; 15-Q drill ≥75% |
+| Computer fundamentals | 10 | Registers, memory hierarchy order, language generations, compiler/assembler, instruction cycle; 10-Q drill ≥80% |
+| Algebra basics | 12 | Expansions, factorization, quadratic equations & roots, simultaneous equations, logs, AP/GP, binomial theorem; 10-Q drill ≥75% |
+| Coordinate geometry | 16 | Midpoint, line equations, intersection, circle, parabola, ellipse, hyperbola, eccentricity/latus rectum, tangent, reflection/scaling, 3-D lines; 15-Q drill ≥75% |
 | English vocabulary | 8 | 10 new words/day + idioms, one-word substitutions, spelling; 15-Q drill ≥80% |
-| Arithmetic core | 14 | Percentage, ratio, average, profit & loss, SI/CI; 15-Q drill ≥75% |
+| Arithmetic core | 14 | Ratio & proportion, averages, profit & loss, SI/CI; 15-Q drill ≥75% |
 
 **Standard-hour split shown; scale proportionally for Core/Full.**
 
@@ -91,8 +91,8 @@ These topics are mechanical and repeat every year. Together they are **~30+ mark
 | Topic | Standard hrs | Notes |
 |---|---:|---|
 | Trigonometry | 12 | Identities, standard values, general solutions, inverse functions, triangles |
-| Probability & counting | 12 | Addition/multiplication rules, cards/dice, conditional, Bayes, permutations & combinations, binomial probability |
-| Boolean algebra | 8 | Laws, duality, De Morgan, simplification, gates |
+| Probability & counting | 12 | Addition/multiplication rules, mutually exclusive events, conditional probability, cards/dice, permutations & combinations, arrangements & committee selection |
+| Boolean algebra | 8 | Laws, duality, De Morgan, simplification, logic gates |
 | Operating systems | 10 | Functions, system calls, scheduling, process states, RTOS, safe mode, kernel |
 | Arithmetic (rest) | 18 | Time–work, speed–distance–trains–boats, mixture, partnership, ages, data interpretation |
 | Reasoning | 20 | Series, syllogism, calendar/clock, coding, blood relations, dice, ranking, Venn, figures, data sufficiency, cause–effect |
@@ -106,13 +106,13 @@ These topics are mechanical and repeat every year. Together they are **~30+ mark
 
 | Topic | Standard hrs | Notes |
 |---|---:|---|
-| Statistics | 4 | SD/variance, correlation, regression, skewness, kurtosis |
-| Matrices & sets | 4 | Determinant, inverse, matrix algebra, power set, Venn |
-| DBMS, web, security | 8 | RDBMS, models, DDL/DML, keys, URL/HTML, WAMP, viruses, passwords |
+| Statistics | 4 | SD/variance, correlation, regression, skewness |
+| Matrices & sets | 4 | Matrix algebra, determinant, sets, universal set |
+| DBMS, web, security | 8 | Database systems, data models, DB users, DDL/DML; HTML/UTF-8, internet & protocols, WAMP; viruses, passwords |
 | General Awareness | 20 | **Business/finance/industry/management** first (~61%), then health, culture, governance, science |
 | English grammar + comprehension | 14 | Clauses, non-finites, voice, error detection, sentence improvement, passage + ordering |
 
-**GA study rule:** one-liner facts, spaced repetition. Spend your hours on RBI/SEBI/IPO/bonds/GST/startups/entrepreneurship/managers/business letters — not on general current affairs.
+**GA study rule:** one-liner facts, spaced repetition. Spend your hours on RBI/SEBI/IPO/bonds/GST/startups/entrepreneurship/management models/business letters — not on general current affairs.
 
 **Exit:** ≥70 on a full paper (mock #3). Target 72–80.
 
@@ -166,7 +166,7 @@ Life will interrupt you. Do this instead of restarting:
 
 1. **Every session ends with one written next action** in `templates/session-log.csv` — e.g. `Next: Trig identities, 15 Q from ...`. When you get time again, you do that task — no planning needed.
 2. **Back after 1–7 days:** first 10 minutes = redo last 5 error-log items. Then continue.
-3. **Back after 1–3 weeks:** first 30 minutes = recall the formula sheet and redo the last 10 error-log items. Then continue. Do not go back to Week 1.
+3. **Back after 1–3 weeks:** first 30 minutes = recall the formula sheet and redo the last 10 error-log items. Then continue from your current stage. Do not restart from Stage 0.
 4. **Back after 3+ weeks:** take one full paper (any year) as a refresh diagnostic, then continue from your current stage. The stages do not expire.
 
 **Never restart the whole plan.** The syllabus checklist shows exactly what is still *not started* or *learning*.
@@ -181,6 +181,8 @@ Life will interrupt you. Do this instead of restarting:
 | `templates/session-log.csv` | Time spent, accuracy, and the single next action | Every session |
 | `templates/mock-tracker.csv` | Total and per-section score, guesses, time left | Every full mock |
 | `templates/error-log.csv` | Mistake type + correct concept + redo dates (3/7/21 days) | After every practice set |
+
+`syllabus-checklist.csv` is a **broad syllabus superset**: it also lists subtopics that did not appear in the 2024–2026 papers (for example deadlock, paging, keys/normalization, URL/HTTP, seating arrangement, binomial probability, power set, direct/indirect speech, satellites & missiles). Keep those low priority — the counts in [`topic-weights.md`](topic-weights.md) are what the papers actually asked.
 
 **Mistake codes:** `C` = concept not known · `S` = silly mistake · `G` = guessed · `T` = time pressure.
 

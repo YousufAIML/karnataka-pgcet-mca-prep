@@ -4,7 +4,7 @@ personal/
 # Generated OCR text (run tools/ocr_papers.py to rebuild)
 ocr/
 
-# Auto-classifier output (use data/topic_tally_2024_2026.csv for hand-verified counts)
+# Auto-classifier output (use data/topic_tally_2024_2026.csv for verified counts)
 data/topic_weights.csv
 data/topic_weights_report.txt
 

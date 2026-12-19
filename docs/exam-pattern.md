@@ -9,13 +9,25 @@ Everything here is taken from the actual 2022–2026 MCA papers, the official KE
 | Questions | **100 MCQs** |
 | Marks | **100** — 1 mark each |
 | Time | **120 minutes** |
-| Negative marking | **None** printed on the papers — attempt every question |
+| Negative marking | **No** — "There is no negative valuation" is printed in the 2025 and 2026 booklets; both the 2025 and 2026 Information Bulletins state there will be no negative marking. The 2024 booklet prints 100 marks for 100 questions and does not print the negative-marking line. |
 | Sections | Mathematics · Computer Awareness · Analytical Ability & Reasoning · General Awareness · General English |
-| Mode | OMR answer sheet in 2024–2026 |
+| Mode | OMR answer sheet in 2024–2026; both Information Bulletins say the exam is conducted through OMR |
 
 **Pace:** 120 min ÷ 100 Q = **72 seconds per question**.
 
-The syllabus PDF published for 2025–26 says "Number of MCQ questions for PGCET is 100. Each question carry one mark" and "Examination mode: Online (computer Based Test)". The 2024–2026 papers themselves were OMR. **Treat the mode as unconfirmed for 2027** and check the 2027 Information Bulletin. The content, timing and strategy below are the same either way.
+What the covers actually print:
+
+| Year | Paper date | Exam time | Max marks | Time for answering | Version code | Source |
+|---|---|---|---:|---|---|---|
+| 2024 | 04-08-2024 | 10:30 am – 12:30 pm | 100 | 120 min (total duration 150 min) | A1 | Paper cover |
+| 2025 | 22-06-2025 | 10:30 am – 12:30 pm | 100 | 120 min | A1 | Bulletin schedule + paper cover |
+| 2026 | 14-06-2026 | 2:30 pm – 4:30 pm | 100 | 120 min (total duration 150 min) | A1 | Official key title ("Held on 14.06.2026") + paper cover |
+
+> **Printing quirk:** the 2026 booklet cover prints "Subject: GENERAL KNOWLEDGE" and paper code `MTA26614` even though its content is MCA. KEA's key for the same exam is titled "Key answer for PGCET-2026 (MCA) Exam - Held on 14.06.2026".
+>
+> **Changed schedule (2026):** the 2026 Information Bulletin (published 30-03-2026) printed the MCA exam for 24-05-2026, 10:30 am – 12:30 pm. The paper actually used and the key title show it was held on 14-06-2026, 2:30 – 4:30 pm. Dates and timings can change after the bulletin — confirm on your hall ticket / the latest KEA notice.
+
+The 2025–26 and 2026–27 MCA syllabus PDFs in `syllabus/` say "Number of MCQ questions for PGCET is 100. Each question carry one mark" and "Examination mode: Online (computer Based Test)". The 2024–2026 papers themselves were OMR. **Treat the mode as unconfirmed for 2027** and check the 2027 Information Bulletin. The content, timing and strategy below are the same either way.
 
 ## Old pattern (2022, 2023)
 
@@ -40,11 +52,11 @@ These papers are still useful for practice (the 2-mark Part B is high value), bu
 | General English | 7 | 6 | 16 | 15 | 10 | **13.7** |
 | **Total** | 80 | 80 | 100 | 100 | 100 | **100** |
 
-\*2022–2023 counted from OCR page order; blocks are approximate. Their totals are 80 because of the old pattern.
+\*2022–2023 are rough counts from OCR page order (not tagged question by question like 2024–2026); blocks are approximate. Their totals are 80 because of the old pattern.
 
-Mathematics has been the largest section every single year — 35% of the paper in 2022–2023 and 25–30% since.
+Mathematics has been the largest section every single year (by section total): about 35% of the paper in 2022–2023 and 25–30% since.
 
-## Expected 2027 ranges
+## Expected 2027 ranges (our extrapolation — not a KEA announcement)
 
 | Section | Expected range | Plan for |
 |---|---:|---:|
@@ -83,4 +95,6 @@ PUC-level **Mathematics** (coordinate geometry, probability, trigonometry, algeb
 - 2023–2026 papers and all keys: official KEA website.
 - 2022 paper: scanned mirror of the actual paper (KEA does not list it publicly); 2022 key is the official KEA key.
 - 2024–2026 keys: use the **A1** column. 2022 key: use **B1**. The 2022 paper is B1.
+- The 2024 and 2025 keys in `answer-keys/` match KEA's revised-key uploads. The 2026 file is KEA's original key dated 15-06-2026; KEA's revised-key corrigendum dated 18-06-2026 is included separately (`answer-keys/PGCET-MCA-2026-revised-key.pdf`). A1 changes: Q15 → GRACE, Q36 → 3, Q77 → 2, Q84 → GRACE, Q88 → GRACE; all other A1 answers are unchanged.
 - Files named `*kannada*` on KEA's site are still English MCA papers.
+- 2024–2026 topic tags and counts are our AI-assisted reading of the papers, not KEA data; method and edge cases are in [`data/README.md`](../data/README.md).

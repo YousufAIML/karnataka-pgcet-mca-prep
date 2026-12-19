@@ -1,6 +1,6 @@
 # Exam-day strategy
 
-100 questions · 100 marks · 120 minutes · **no negative marking**.
+100 questions · 100 marks · 120 minutes · **no negative marking** (printed in the 2025 and 2026 booklets; the 2025 and 2026 Information Bulletins say the same).
 
 The paper is not hard. It is **fast**. Most marks are lost to slow questions and OMR bubbling errors, not to unknown concepts.
 
@@ -10,8 +10,8 @@ The paper is not hard. It is **fast**. Most marks are lost to slow questions and
 
 | Pass | Time | What to do | Target |
 |---|---|---|---|
-| **Pass 1** | 0–50 min | Computer + GA + English (≈57 Q). Factual and fast. Answer what you know immediately. | 45–50 correct |
-| **Pass 2** | 50–105 min | Math + Aptitude easy/medium (≈43 Q). Skip anything over 90 seconds and mark it. | 32–36 correct |
+| **Pass 1** | 0–50 min | Computer + GA + English (≈56 Q). Factual and fast. Answer what you know immediately. | 45–50 correct |
+| **Pass 2** | 50–105 min | Math + Aptitude easy/medium (≈44 Q). Skip anything over 90 seconds and mark it. | 32–36 correct |
 | **Pass 3** | 105–118 min | Hard questions. Solve or make an educated guess on **every** blank. | 5–8 correct |
 | **Final** | 118–120 min | Verify: no blank, no double-bubbled row, version code correct. | — |
 
@@ -22,7 +22,7 @@ Adapt the section order to the paper: in 2024 Computer was first, in 2025–2026
 - **Never spend more than 2 minutes** on a question in Pass 1. Mark it and move.
 - **If a math question isn't solved in 90 seconds**, mark it and move.
 - **Attempt all 100.** A blank is a guaranteed zero; a guess has a 25% chance.
-- **No negative marking** is printed on the 2024–2026 papers. If a future bulletin introduces negative marking, change this rule — read the bulletin and the paper instructions.
+- **No negative marking** is printed in the 2025 and 2026 booklets ("There is no negative valuation") and stated in the 2025 and 2026 Information Bulletins. The 2024 booklet gives 100 marks for 100 questions and does not print the line. If a future bulletin introduces negative marking, change this rule — read the bulletin and the paper instructions.
 
 ---
 

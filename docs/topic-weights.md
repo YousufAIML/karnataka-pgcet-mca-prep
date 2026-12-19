@@ -2,12 +2,14 @@
 
 ## Method
 
-Every question in the **2024, 2025 and 2026** papers — 300 questions — was read and tagged by topic, then checked against the official KEA answer keys. The 2022–2023 papers use the old 80-question pattern and are excluded from these weights.
+Every question in the **2024, 2025 and 2026** papers — 300 questions — was read and tagged by topic (compiled with AI assistance and checked against the printed papers). These are **not official KEA statistics**: KEA publishes no topic weights. The 2022–2023 papers use the old 80-question pattern and are excluded from these weights.
 
-- Raw counts: [`data/topic_tally_2024_2026.csv`](../data/topic_tally_2024_2026.csv)
-- All 460 parsed questions: [`data/questions_v2.csv`](../data/questions_v2.csv)
+- Per-question tags (source of truth): [`data/question_topics_2024_2026.csv`](../data/question_topics_2024_2026.csv)
+- Summary counts: [`data/topic_tally_2024_2026.csv`](../data/topic_tally_2024_2026.csv)
+- All 460 parsed questions (raw OCR text): [`data/questions_v2.csv`](../data/questions_v2.csv)
+- Run `python tools/verify_tally.py` to confirm every table below reconciles with the per-question file.
 
-A few questions are ambiguous (a geometry question that is also calculus, a probability question inside the computer block). They were assigned to the primary topic; shares are rounded, so columns may add to 99–101%.
+Sections follow the printed blocks in each paper. A few questions are off-topic for the block they sit in (see [known edge cases](../data/README.md#known-edge-cases-and-judgment-calls)); they stay in the block where they were printed. Shares are rounded, so columns may add to 99–101%.
 
 ---
 
@@ -30,13 +32,13 @@ A few questions are ambiguous (a geometry question that is also calculus, a prob
 
 | Topic | 2024 | 2025 | 2026 | Total | Share | What they ask |
 |---|---:|---:|---:|---:|---:|---|
-| Coordinate Geometry | 4 | 6 | 7 | **17** | 21% | Distance, midpoint, section formula, line equations, intersection, circle, parabola, ellipse, hyperbola, eccentricity, latus rectum, tangent, reflection, 3-D lines, scaling |
-| Probability & Counting | 4 | 3 | 7 | **14** | 18% | Addition/multiplication rules, mutually exclusive events, conditional/Bayes, dice, cards, arrangements, committee selection, binomial |
+| Coordinate Geometry | 4 | 6 | 7 | **17** | 21% | Distance between foci, midpoint, line equations, intersection, circle, parabola, ellipse, hyperbola, eccentricity, latus rectum, tangent, reflection, 3-D lines, scaling |
+| Probability & Counting | 4 | 3 | 7 | **14** | 18% | Addition/multiplication rules, mutually exclusive events, conditional probability, dice, cards, arrangements, committee selection |
 | Trigonometry | 5 | 4 | 4 | **13** | 16% | Standard values, identities, general solutions, inverse functions, principal values, triangle properties |
-| Algebra & Progressions | 4 | 4 | 4 | **12** | 15% | Expansion, factorization, quadratic roots, simultaneous equations, logs, indices, AP/GP, binomial theorem, series |
+| Algebra & Progressions | 4 | 4 | 4 | **12** | 15% | Expansion, factorization, quadratic equations & roots, simultaneous equations, logs, AP/GP, binomial theorem, series |
 | Boolean algebra | 5 | 3 | 3 | **11** | 14% | Boolean laws, duality, De Morgan, simplification, logic gates |
-| Matrices & Sets | 1 | 2 | 3 | **6** | 8% | Matrix algebra, determinant, inverse, sets, power set, universal set |
-| Statistics | 1 | 3 | 1 | **5** | 6% | Standard deviation, variance, correlation coefficient, regression lines, skewness, kurtosis |
+| Matrices & Sets | 1 | 2 | 3 | **6** | 8% | Matrix algebra (A+B, AB, AA′), determinant, sets, universal set |
+| Statistics | 1 | 3 | 1 | **5** | 6% | Standard deviation, variance, correlation coefficient, regression lines, skewness |
 | Number systems (binary) | 0 | 0 | 1 | 1 | 1% | Binary arithmetic asked in the math block |
 | Commercial arithmetic | 1 | 0 | 0 | 1 | 1% | Stock / income |
 
@@ -51,13 +53,13 @@ A few questions are ambiguous (a geometry question that is also calculus, a prob
 | Topic | 2024 | 2025 | 2026 | Total | Share | What they ask |
 |---|---:|---:|---:|---:|---:|---|
 | Data Representation & Binary | 9 | 9 | 8 | **26** | 38% | Binary/octal/hex conversion, 1's and 2's complement, BCD, ASCII/Unicode, floating point, binary arithmetic, storage units |
-| Computer Fundamentals | 5 | 4 | 9 | **18** | 26% | CPU, registers (IR/MAR/MDR), memory hierarchy, input/output devices, software types, language generations, compiler/interpreter, instruction cycle, operator precedence |
+| Computer Fundamentals | 5 | 4 | 9 | **18** | 26% | CPU, registers (IR/MAR/MDR), memory hierarchy, cache, input/output devices, software types, language generations, compiler/assembler, instruction cycle, operator precedence, memory chip organization |
 | Operating Systems | 4 | 4 | 4 | **12** | 18% | OS functions, system calls, booting, scheduling (FCFS/SJF/RR/priority), process states, RTOS, Linux kernel, Windows safe mode, multitasking |
-| DBMS | 1 | 1 | 3 | **5** | 7% | Database/RDBMS, data models, DB users, DDL/DML |
-| Internet, Web & Networks | 1 | 1 | 1 | **3** | 4% | URL, HTML/UTF-8, web pages, internet basics, WAMP |
-| Security | 0 | 2 | 0 | **2** | 3% | Viruses/worms, passwords |
-| Boolean / gates | 0 | 1 | 0 | 1 | 1% | Universal gates |
-| Probability (asked in this block) | 0 | 1 | 0 | 1 | 1% | Simple distribution question (2025 Q43) |
+| DBMS | 1 | 1 | 3 | **5** | 7% | Information/database systems, data models, database users, DDL/DML |
+| Internet Web & Networks | 1 | 1 | 1 | **3** | 4% | HTML/UTF-8 encoding, internet basics (IP address, protocols), WAMP |
+| Security | 0 | 2 | 0 | **2** | 3% | Computer viruses, passwords |
+| Boolean/Gates | 0 | 1 | 0 | 1 | 1% | Universal gates (NAND, NOR) |
+| Probability (inside this block) | 0 | 1 | 0 | 1 | 1% | Simple distribution question (2025 Q43) |
 
 **One in every three computer questions is number systems.** Master it first — it is mechanical, practice-heavy and the easiest full-marks block in the exam.
 
@@ -118,11 +120,11 @@ This is **not** a current-affairs section. It is a business-awareness section wi
 
 | Area | 2024 | 2025 | 2026 | Total | Share | Examples from the papers |
 |---|---:|---:|---:|---:|---:|---|
-| Business, Finance, Industry, Management, Business Communication | 14 | 11 | 11 | **36** | 61% | RBI functions, SEBI, IPO, primary market, P/E ratio, market cap, bonds, GST, Porter's five forces, Gantt chart, Tuckman model, bootstrap, startups, venture capital, cabotage, intermodal transport, e-commerce C2C, business letters, entrepreneurship |
+| Business Finance Industry & Management | 14 | 11 | 11 | **36** | 61% | Central bank/RBI functions, SEBI, IPO, primary market, P/E ratio, market capitalization, bonds, GST, Porter's five forces, Gantt chart, Tuckman model, bootstrap, startups, venture capital, cabotage, intermodal transport, e-commerce C2C, business letters, entrepreneurship |
 | Health | 2 | 5 | 2 | **9** | 15% | Vitamins and deficiency diseases, Health Belief Model, PMSBY, IMR/MMR, healthcare disparities, cultural humility |
-| Science & Technology | 1 | 1 | 3 | **5** | 8% | Nobel Prize, sublimation, Earth's mantle, LiDAR/ADAS, satellites, missiles |
-| Culture & History | 2 | 1 | 2 | **5** | 8% | Cultural lag, cultural assimilation, inclusive workplace, Indian history events |
-| Polity & Governance | 1 | 1 | 2 | **4** | 7% | E-governance projects (Nanna Bhoomi, e-Kshana, Kaveri, Shakti), MSME schemes, NCTE, CAG |
+| Science & Technology | 1 | 1 | 3 | **5** | 8% | General relativity, LiDAR/ADAS, Nobel Prize, sublimation, Earth's mantle |
+| Culture & History | 2 | 1 | 2 | **5** | 8% | Cultural lag, cultural assimilation, inclusive workplace, Indian history events, gender studies |
+| Polity & Governance | 1 | 1 | 2 | **4** | 7% | Governance principles, government projects (Nanna Bhoomi, e-Kshana, Kaveri, Shakti), MSME schemes, NCTE |
 
 **GA priority:** business/finance first; health second; then culture/governance/science. Do not read the whole newspaper — the business pages are enough.
 
@@ -132,11 +134,12 @@ This is **not** a current-affairs section. It is a business-awareness section wi
 
 | Area | 2024 | 2025 | 2026 | Total | Share | What they ask |
 |---|---:|---:|---:|---:|---:|---|
-| Grammar & Usage | 6 | 5 | 3 | **14** | 34% | Subject–verb agreement, tenses, articles, prepositions, active/passive, direct/indirect, clauses, non-finites, error detection, sentence improvement |
-| Comprehension & sentence ordering | 6 | 5 | 3 | **14** | 34% | One full passage each year (4–5 questions) + paragraph/sentence sequencing |
-| Vocabulary | 4 | 5 | 4 | **13** | 32% | Synonyms, antonyms, idioms/phrases, one-word substitution, spelling |
+| Grammar & Usage | 6 | 5 | 2 | **13** | 32% | Error detection, sentence improvement, word forms & fill-in-the-blank, active/passive, clauses, non-finites, jumbled sentence parts, grammatical correctness |
+| Comprehension & ordering | 6 | 5 | 4 | **15** | 37% | One full passage each year (5 Q in 2024, 4 in 2025, 3 in 2026) + sentence ordering (1 Q each year) |
+| Vocabulary | 4 | 5 | 4 | **13** | 32% | Synonyms, antonyms, idioms/phrases, one-word substitution, spelling, word choice in context |
+| **Total** | 16 | 15 | 10 | **41** | 100% | |
 
-All three blocks are almost equal. **Do not skip comprehension** because it "looks long" — it is a third of the section.
+All three blocks are almost equal (13–15 Q each). **Do not skip comprehension** because it "looks long" — it is the biggest third of the section.
 
 ---
 
@@ -150,10 +153,10 @@ All three blocks are almost equal. **Do not skip comprehension** because it "loo
 | 4 | Arithmetic (all types) | 8.3 | Aptitude |
 | 5 | Computer fundamentals | 6.0 | Computer |
 | 6 | Coordinate geometry | 5.7 | Math |
-| 7 | Probability & counting | 4.7 | Math |
-| 8 | English grammar | 4.7 | English |
-| 9 | English comprehension | 4.7 | English |
-| 10 | Trigonometry | 4.3 | Math |
+| 7 | English comprehension & ordering | 5.0 | English |
+| 8 | Probability & counting | 4.7 | Math |
+| 9 | Trigonometry | 4.3 | Math |
+| 10 | English grammar | 4.3 | English |
 | 11 | English vocabulary | 4.3 | English |
 | 12 | Algebra & progressions | 4.0 | Math |
 | 13 | Operating systems | 4.0 | Computer |
@@ -168,11 +171,12 @@ All three blocks are almost equal. **Do not skip comprehension** because it "loo
 ### Three things this table shows that most advice misses
 
 1. **Business/finance GA is the single largest topic in the exam** — bigger than any math topic. Twenty minutes a day on the business page beats an extra hour of calculus.
-2. **Reasoning + Arithmetic = 17 marks**, the same as the entire computer section — and faster to improve than math.
+2. **Reasoning + Arithmetic = 17.3 marks** — more than all of General English (13.7) and nearly as much as the whole Computer Awareness section (22.7). It is also faster to improve than mathematics.
 3. **Data representation alone is 8.7 marks** — the easiest full-marks block in the paper.
 
 ## Caveats
 
+- Tags were compiled with AI assistance from the printed questions; they are study-planning judgments, not KEA data. If a tag looks wrong, open an issue with the year and question number.
 - Counts are by topic as it appears in the question, not by official syllabus heading.
-- Section counts can shift by 1–2 questions because some questions sit in another section's block (2025 Q43, 2026 Q17).
+- Section counts can shift by 1–2 questions because some questions sit in another section's block (2024 Q1, 2025 Q43, 2026 Q17).
 - 2027 could shift a few questions between sections. The ranges (Math 25–30, Computer 20–25, Aptitude 15–19, GA 19–20, English 10–16) are what to plan for.

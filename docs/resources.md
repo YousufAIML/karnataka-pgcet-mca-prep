@@ -24,7 +24,7 @@ Local copies are in `syllabus/`.
 4. Any syllabus change.
 5. Admission rules, counselling schedule, eligibility.
 
-> Note: `syllabus/PGCET-2026-MCA-Syllabus.pdf` in this repo was obtained from a third-party mirror (`studyriserr.com`), not directly from the KEA domain. Its content ("100 MCQs, 1 mark each, online CBT") matches KEA's 2025 syllabus except for the mode line. Treat the mode as unconfirmed until the 2027 bulletin.
+> Note: `syllabus/PGCET-2026-MCA-Syllabus.pdf` (labelled "PGCET: 2026 – 27") was obtained from a third-party mirror (`studyriserr.com`), not directly from the KEA domain. Its text matches the official 2025–26 file on KEA's site (compared against it: only the year, the header/watermark and minor spacing differ). Both files print "Number of MCQ questions for PGCET is 100. Each question carry one mark" and "Examination mode: Online (computer Based Test)", even though the 2024–2026 papers were OMR. Treat the mode as unconfirmed until the 2027 bulletin.
 
 ---
 
@@ -83,8 +83,9 @@ Do **not** buy a current-affairs yearbook for this exam.
 ## How the analysis was produced (if you want to redo it)
 
 1. `tools/ocr_papers.py` converts each PDF to text using RapidOCR (`ocr/`).
-2. `tools/analyze_papers.py` parses question numbers and saves all 460 questions to `data/questions_v2.csv`.
-3. `tools/topic_weights.py` produces automatic section/topic counts.
-4. The **hand-verified counts** in `data/topic_tally_2024_2026.csv` were checked question by question; the automatic classifier can mislabel questions (it leaves many math questions as "Other"), so trust the tally file.
+2. `tools/analyze_papers.py` parses question numbers and saves all 460 questions to `data/questions_v2.csv`. The text is raw OCR (occasionally garbled or merged across questions) and its `category` column is only a rough automatic guess — not the topic tag.
+3. `tools/topic_weights.py` produces automatic section/topic matrices for a rough first pass.
+4. The **per-question data** (compiled with AI assistance) comes from reading every 2024–2026 question and recording its section and topic in `data/question_topics_2024_2026.csv` (300 rows, one per question); `data/topic_tally_2024_2026.csv` and `data/section_weights.csv` are summaries of that file. The automatic classifier mislabels many questions (it leaves many math questions as "Other"), so trust the per-question file and the tally, not the auto output. Because the reading was AI-assisted, treat the tags as a checked first pass and report any mislabel with the year and question number.
+5. `python tools/verify_tally.py` checks that the per-question file, the tally, `section_weights.csv` and the tables in `docs/topic-weights.md` all agree. Method and caveats: [`data/README.md`](../data/README.md).
 
 Requirements: Python 3.10+, `pip install -r tools/requirements.txt`.
