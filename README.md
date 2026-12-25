@@ -10,6 +10,7 @@
 [![No negative marking](https://img.shields.io/badge/NEGATIVE_MARKING-NONE-16A34A?style=for-the-badge)](#exam-at-a-glance)
 [![Papers 2022–2026](https://img.shields.io/badge/PAPERS-2022%E2%80%932026-EA580C?style=for-the-badge)](#papers-and-keys)
 [![MIT License](https://img.shields.io/badge/LICENSE-MIT-64748B?style=for-the-badge)](LICENSE)
+[![Live page](https://img.shields.io/badge/LANDING_PAGE-OPEN-4F46E5?style=for-the-badge)](https://yousufaiml.github.io/karnataka-pgcet-mca-prep/)
 
 **Stop studying generic advice. Study what the actual papers ask.**
 
@@ -114,7 +115,7 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 | 📄 [`papers/`](papers/) | 5 real question papers (2022–2026) |
 | 🔑 [`answer-keys/`](answer-keys/) | Official KEA answer keys + the 2026 revised-key corrigendum |
 | 📚 [`syllabus/`](syllabus/) | MCA syllabi + 2025 and 2026 Information Bulletins |
-| 🧭 [`docs/`](docs/) | [Exam pattern](docs/exam-pattern.md) · [Topic weights](docs/topic-weights.md) · [Study plan](docs/study-plan.md) · [Exam-day strategy](docs/exam-day.md) · [Free resources](docs/resources.md) |
+| 🧭 [`docs/`](docs/) | 🌐 [Landing page](https://yousufaiml.github.io/karnataka-pgcet-mca-prep/) · [Exam pattern](docs/exam-pattern.md) · [Topic weights](docs/topic-weights.md) · [Study plan](docs/study-plan.md) · [Exam-day strategy](docs/exam-day.md) · [Free resources](docs/resources.md) |
 | 📊 [`data/`](data/) | [Per-question tags](data/question_topics_2024_2026.csv) (source of truth) · [Topic tally](data/topic_tally_2024_2026.csv) · [Section weights](data/section_weights.csv) · [All 460 questions](data/questions_v2.csv) · [Data notes](data/README.md) |
 | 📋 [`templates/`](templates/) | [Practice OMR sheet](templates/PGCET-MCA-OMR-100Q-practice.pdf) (100 Q, A4, print at 100%) · [Syllabus checklist](templates/syllabus-checklist.csv) · [Mock tracker](templates/mock-tracker.csv) · [Error log](templates/error-log.csv) · [Session log](templates/session-log.csv) |
 | 🛠️ [`tools/`](tools/) | OCR, parser, rough auto weights, [`make_omr.py`](tools/make_omr.py) (rebuilds the OMR sheet) and [`verify_tally.py`](tools/verify_tally.py) |
@@ -129,6 +130,7 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 ├── answer-keys/        official KEA answer keys (+ 2026 revised-key corrigendum)
 ├── syllabus/           MCA syllabus + information bulletins
 ├── docs/
+│   ├── index.html          GitHub Pages landing page (yousufaiml.github.io/karnataka-pgcet-mca-prep)
 │   ├── exam-pattern.md     verified pattern, old vs new
 │   ├── topic-weights.md    real section and topic counts
 │   ├── study-plan.md       block-based plan, no dates
