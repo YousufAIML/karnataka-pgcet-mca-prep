@@ -1,0 +1,2 @@
+# PDFs are binary: never apply line-ending conversion on checkout/commit
+*.pdf binary
