@@ -3,280 +3,733 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4efe3">
 <title>Karnataka PGCET MCA Prep Kit — Papers, Keys, Study Plan &amp; OMR Sheet</title>
 <meta name="description" content="Unofficial, free Karnataka PGCET MCA prep kit: 2022–2026 question papers, official KEA answer keys, topic-wise weightage, study plan and a printable KEA-style OMR practice sheet (100 questions).">
-<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f4efe3'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%2315181f' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23173ea5'/%3E%3C/svg%3E">
 <style>
   :root {
-    --bg: #f8fafc;
-    --card: #ffffff;
-    --text: #0f172a;
-    --muted: #475569;
-    --line: #e2e8f0;
-    --accent: #4f46e5;
-    --accent-hover: #4338ca;
-    --accent-ink: #ffffff;
-    --soft: #eef2ff;
-    --soft-text: #3730a3;
-    --warn-bg: #fffbeb;
-    --warn-line: #fde68a;
-    --warn-text: #78350f;
-    --code-bg: #f1f5f9;
-    --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px rgba(15, 23, 42, .05);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b1120;
-      --card: #111a2e;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --line: #1e293b;
-      --accent: #818cf8;
-      --accent-hover: #a5b4fc;
-      --accent-ink: #0b1120;
-      --soft: #1e1b4b;
-      --soft-text: #c7d2fe;
-      --warn-bg: #1c1917;
-      --warn-line: #78350f;
-      --warn-text: #fcd34d;
-      --code-bg: #1e293b;
-      --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .35);
-    }
+    --paper: #f4efe3;
+    --paper-2: #fbf8f0;
+    --ink: #15181f;
+    --ink-soft: #383d45;
+    --pencil: #625d52;
+    --rule: #cfc6b2;
+    --rule-dark: #9a917d;
+    --blue: #173ea5;
+    --blue-deep: #0f2d7e;
+    --red: #b3261e;
+    --highlight: #ffe27a;
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    --mono: "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; color-scheme: light; }
   body {
     margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #ded5c2;
+    background-image: radial-gradient(rgba(52, 42, 22, .13) .7px, transparent .8px);
+    background-size: 9px 9px;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
   }
-  a { color: var(--accent); text-underline-offset: 2px; }
-  a:hover { color: var(--accent-hover); }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  .topbar {
-    border-bottom: 1px solid var(--line);
-    background: color-mix(in srgb, var(--card) 88%, transparent);
-    backdrop-filter: blur(8px);
-    position: sticky; top: 0; z-index: 10;
+  ::selection { background: var(--highlight); color: var(--ink); }
+  a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--blue-deep); }
+  .skip {
+    position: absolute; left: -9999px; top: 0;
   }
-  .topbar .wrap {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 12px; min-height: 56px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px;
+  .skip:focus {
+    left: 12px; top: 12px; z-index: 30; padding: 10px 14px;
+    background: var(--ink); color: var(--paper-2); font: 700 12px var(--mono);
   }
-  .brand { font-weight: 800; letter-spacing: -.02em; text-decoration: none; color: var(--text); }
-  .brand span { color: var(--accent); }
-  .navlinks { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 14px; }
-  .navlinks a { color: var(--muted); text-decoration: none; font-weight: 600; }
-  .navlinks a:hover { color: var(--text); }
-  .pill {
-    display: inline-block; padding: 2px 9px; border-radius: 999px;
-    background: var(--soft); color: var(--soft-text);
-    font-size: 12px; font-weight: 700; letter-spacing: .01em;
+  .sheet {
+    max-width: 1120px;
+    margin: 26px auto 46px;
+    padding: clamp(24px, 4.2vw, 58px);
+    background-color: var(--paper);
+    background-image: radial-gradient(rgba(72, 60, 34, .06) .7px, transparent .8px);
+    background-size: 14px 14px;
+    box-shadow: 0 0 0 1px rgba(60, 48, 25, .16), 0 26px 50px -28px rgba(42, 32, 12, .5);
   }
+
+  /* ---------- Masthead ---------- */
+  .mast-strip {
+    display: grid;
+    grid-template-columns: 10px auto 1fr 10px;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--rule-dark);
+    font: 700 10.5px/1.4 var(--mono);
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .mast-strip .mid { text-align: right; color: var(--pencil); font-weight: 600; }
+  .reg-sq { width: 10px; height: 10px; background: var(--ink); display: block; }
+
   .hero {
-    padding: 56px 0 34px;
-    background:
-      radial-gradient(900px 380px at 15% -10%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%),
-      radial-gradient(700px 320px at 100% 0%, color-mix(in srgb, #0891b2 12%, transparent), transparent 70%);
+    display: grid;
+    grid-template-columns: minmax(0, 1.34fr) minmax(0, .82fr);
+    gap: clamp(28px, 5vw, 64px);
+    align-items: center;
+    padding: 40px 0 8px;
   }
-  .hero h1 {
-    margin: 14px 0 12px;
-    font-size: clamp(2rem, 5vw, 3.1rem);
-    line-height: 1.12;
-    letter-spacing: -.035em;
+  .kicker {
+    margin: 0;
+    font: 700 11.5px/1.5 var(--mono);
+    letter-spacing: .11em;
+    text-transform: uppercase;
+    color: var(--red);
   }
-  .hero p.lead { margin: 0 0 24px; max-width: 680px; font-size: 1.08rem; color: var(--muted); }
-  .btns { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  h1 {
+    margin: 14px 0 18px;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(2.7rem, 5.9vw, 4.75rem);
+    line-height: 1.01;
+    letter-spacing: -.03em;
+    text-wrap: balance;
+  }
+  .mark {
+    background: linear-gradient(180deg, transparent 59%, var(--highlight) 59%, var(--highlight) 93%, transparent 93%);
+    padding: 0 .04em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .standfirst {
+    margin: 0 0 24px;
+    max-width: 54ch;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 11px 17px; border-radius: 12px;
-    font-weight: 700; font-size: 15px; text-decoration: none;
-    border: 1px solid transparent; line-height: 1.2;
-    transition: transform .08s ease, background .12s ease, border-color .12s ease;
+    padding: 13px 19px;
+    border: 2px solid var(--ink);
+    font: 700 12.5px/1.2 var(--mono);
+    letter-spacing: .03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: transform .08s ease, box-shadow .08s ease, background-color .12s ease;
   }
-  .btn:active { transform: translateY(1px); }
-  .btn-primary { background: var(--accent); color: var(--accent-ink); }
-  .btn-primary:hover { background: var(--accent-hover); color: var(--accent-ink); }
-  .btn-ghost { background: var(--card); color: var(--text); border-color: var(--line); box-shadow: var(--shadow); }
-  .btn-ghost:hover { border-color: var(--accent); color: var(--text); }
-  .btn-sm { padding: 7px 12px; font-size: 13.5px; border-radius: 9px; }
-  .stats {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-    gap: 12px; margin-top: 30px;
+  .btn-ink { background: var(--ink); color: var(--paper-2); box-shadow: 4px 4px 0 var(--blue); }
+  .btn-ink:hover { color: var(--paper-2); background: #000; transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var(--blue); }
+  .btn-ink:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--blue); }
+  .btn-outline { background: transparent; color: var(--ink); box-shadow: 4px 4px 0 var(--rule-dark); }
+  .btn-outline:hover { color: var(--ink); background: var(--paper-2); transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var(--rule-dark); }
+  .btn-outline:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--rule-dark); }
+  .hero-meta {
+    margin: 18px 0 0;
+    font: 600 11px/1.6 var(--mono);
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--pencil);
   }
-  .stat {
-    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-    padding: 14px 16px; box-shadow: var(--shadow);
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+  /* ---------- Figure: 100 bubbles ---------- */
+  .figure {
+    position: relative;
+    border: 1.5px solid var(--ink);
+    background: var(--paper-2);
+    padding: 17px 17px 15px;
+    box-shadow: 6px 6px 0 var(--rule-dark);
+    transform: rotate(-.7deg);
+    margin: 10px 0;
   }
-  .stat b { display: block; font-size: 1.22rem; letter-spacing: -.02em; }
-  .stat span { font-size: 13px; color: var(--muted); }
-  section { padding: 26px 0; }
-  section h2 { margin: 0 0 6px; font-size: clamp(1.35rem, 2.6vw, 1.75rem); letter-spacing: -.025em; }
-  section .sub { margin: 0 0 18px; color: var(--muted); max-width: 740px; }
-  .card {
-    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
-    padding: 22px; box-shadow: var(--shadow);
+  .figure-label {
+    display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    margin: 0 0 13px;
+    font: 700 10px/1.4 var(--mono);
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--pencil);
   }
-  .omr-card {
-    display: grid; grid-template-columns: 1.05fr .95fr; gap: 24px; align-items: start;
+  .bubbles {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 4.5px;
+    margin-bottom: 14px;
   }
-  @media (max-width: 780px) { .omr-card { grid-template-columns: 1fr; } }
-  .omr-card h3 { margin: 6px 0 8px; font-size: 1.35rem; letter-spacing: -.02em; }
-  .omr-card p { margin: 0 0 14px; color: var(--muted); }
-  .fields { margin: 0 0 18px; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 14.5px; }
-  .fields li { padding-left: 22px; position: relative; }
-  .fields li::before {
-    content: "✓"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 800;
+  .bubble {
+    display: block;
+    aspect-ratio: 1;
+    padding: 2px;
+    border: 1.5px solid var(--ink);
+    border-radius: 50%;
   }
-  .steps { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: 14.5px; }
-  .steps li::marker { font-weight: 800; color: var(--accent); }
-  .callout {
-    border: 1px solid var(--warn-line); background: var(--warn-bg); color: var(--warn-text);
-    border-radius: 12px; padding: 10px 13px; font-size: 13.5px; margin-top: 16px;
+  .bubble::after {
+    content: "";
+    display: block;
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    background: var(--c);
+    box-shadow: inset -1px -1.5px 0 rgba(0, 0, 0, .26), inset 1px 1px 0 rgba(255, 255, 255, .22);
   }
-  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: var(--shadow); }
-  table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 620px; }
-  th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
-  tr:last-child td { border-bottom: 0; }
-  th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: color-mix(in srgb, var(--line) 35%, transparent); }
-  td.year { font-weight: 800; white-space: nowrap; }
-  .tag {
-    display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--code-bg);
-    font: 600 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: nowrap;
+  .bubble.math { --c: #173ea5; }
+  .bubble.comp { --c: #1d2430; }
+  .bubble.anal { --c: #0e6f5c; }
+  .bubble.ga   { --c: #b3261e; }
+  .bubble.eng  { --c: #b07a14; }
+  .legend {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 12px 0 0;
+    border-top: 1px dashed var(--rule-dark);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4px 12px;
+    font: 600 10.5px/1.6 var(--mono);
+    color: var(--ink-soft);
   }
-  .links { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
-  .links a { font-weight: 650; white-space: nowrap; }
-  .small { font-size: 13px; color: var(--muted); }
-  .small .tag, p.small, .callout, .fields { overflow-wrap: anywhere; }
-  .scroll-hint { display: none; font-size: 12.5px; color: var(--muted); margin: 0 0 8px; }
-  @media (max-width: 700px) { .scroll-hint { display: block; } }
-  .grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px;
+  .legend li { display: flex; align-items: center; gap: 6px; white-space: nowrap; min-width: 0; }
+  .legend b { margin-left: auto; color: var(--ink); }
+  .swatch { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: 0 0 auto; }
+  .swatch.math { --c: #173ea5; }
+  .swatch.comp { --c: #1d2430; }
+  .swatch.anal { --c: #0e6f5c; }
+  .swatch.ga   { --c: #b3261e; }
+  .swatch.eng  { --c: #b07a14; }
+  .figure figcaption {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--pencil);
   }
-  .doc-card {
-    display: flex; flex-direction: column; gap: 6px;
-    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-    padding: 16px 17px; text-decoration: none; color: var(--text); box-shadow: var(--shadow);
-    transition: border-color .12s ease, transform .08s ease;
+
+  /* ---------- Section headers ---------- */
+  main { display: block; }
+  .block { padding-top: 54px; }
+  .block-head {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 14px;
+    padding-top: 14px;
+    border-top: 2px solid var(--ink);
   }
-  .doc-card:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
-  .doc-card b { font-size: 15.5px; letter-spacing: -.01em; }
-  .doc-card span { font-size: 13.5px; color: var(--muted); }
-  .doc-card em { font-style: normal; font-size: 12px; font-weight: 700; color: var(--accent); margin-top: 2px; }
-  .download-all {
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    flex-wrap: wrap; background: var(--soft); border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
-    border-radius: 16px; padding: 20px 22px;
+  .qno {
+    width: 36px; height: 36px;
+    border: 2px solid var(--ink);
+    border-radius: 50%;
+    display: inline-grid; place-items: center;
+    font: 700 11px/1 var(--mono);
+    letter-spacing: .02em;
   }
-  .download-all h3 { margin: 0 0 3px; font-size: 1.1rem; }
-  .download-all p { margin: 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+  h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(1.75rem, 3.4vw, 2.45rem);
+    line-height: 1.1;
+    letter-spacing: -.02em;
+  }
+  .block-tag {
+    font: 600 10.5px/1.5 var(--mono);
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--pencil);
+    text-align: right;
+  }
+  .section-lead {
+    margin: 14px 0 24px;
+    max-width: 72ch;
+    font-size: 17.5px;
+    color: var(--ink-soft);
+  }
+  h3 {
+    font-family: var(--serif);
+    font-weight: 700;
+    letter-spacing: -.01em;
+  }
+
+  /* ---------- OMR ---------- */
+  .omr-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+    gap: clamp(30px, 4.5vw, 56px);
+    align-items: start;
+  }
+  .preview { margin: 0; position: relative; }
+  .preview img {
+    display: block;
+    width: 100%; height: auto;
+    border: 1.5px solid var(--ink);
+    background: #fff;
+    box-shadow: 8px 8px 0 var(--rule-dark);
+    transform: rotate(-.7deg);
+  }
+  .preview .stamp {
+    position: absolute;
+    right: 8px; bottom: 66px;
+    padding: 6px 10px;
+    border: 2px solid var(--red);
+    outline: 1px solid var(--red);
+    outline-offset: 2px;
+    background: rgba(244, 239, 227, .84);
+    color: var(--red);
+    font: 700 9.5px/1.35 var(--mono);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    text-align: center;
+    transform: rotate(-5deg);
+    mix-blend-mode: multiply;
+  }
+  .preview figcaption {
+    margin-top: 15px;
+    font: 600 10.5px/1.5 var(--mono);
+    letter-spacing: .04em;
+    color: var(--pencil);
+    overflow-wrap: anywhere;
+  }
+  .omr-copy > p:first-child { margin-top: 0; color: var(--ink-soft); }
+  .spec {
+    margin: 6px 0 22px;
+    border-top: 1.5px solid var(--ink);
+  }
+  .spec > div {
+    display: grid;
+    grid-template-columns: 148px 1fr;
+    gap: 14px;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--rule-dark);
+  }
+  .spec dt {
+    font: 700 11px/1.7 var(--mono);
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .spec dd { margin: 0; font-size: 15.5px; line-height: 1.5; color: var(--ink-soft); }
+  .subhead {
+    margin: 24px 0 10px;
+    font: 700 11px/1.5 var(--mono);
+    letter-spacing: .11em;
+    text-transform: uppercase;
+    color: var(--pencil);
+  }
+  ol.steps {
+    list-style: none;
+    counter-reset: step;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 36px;
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0; top: 2px;
+    width: 22px; height: 22px;
+    border: 1.5px solid var(--ink);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font: 700 10.5px/1 var(--mono);
+    color: var(--ink);
+  }
+  .red-note {
+    margin: 22px 0 0;
+    padding: 2px 0 2px 14px;
+    border-left: 3px solid var(--red);
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .red-note strong { color: var(--red); }
+
+  /* ---------- Papers table ---------- */
+  .table-wrap { overflow-x: auto; }
+  table.ledger {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  .ledger th {
+    padding: 0 12px 9px;
+    border-bottom: 2px solid var(--ink);
+    font: 700 10.5px/1.4 var(--mono);
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--pencil);
+    white-space: nowrap;
+  }
+  .ledger td {
+    padding: 12px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: middle;
+  }
+  .ledger tbody tr:hover { background: var(--paper-2); }
+  .ledger .yr { font-weight: 700; font-size: 21px; line-height: 1; white-space: nowrap; }
+  .ledger .qcount { font: 600 12px/1.5 var(--mono); color: var(--ink-soft); white-space: nowrap; }
+  .vcode {
+    display: inline-block;
+    min-width: 38px;
+    padding: 3px 7px;
+    border: 1.5px solid var(--ink);
+    background: var(--paper-2);
+    text-align: center;
+    font: 700 12px/1.2 var(--mono);
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
+  .dl {
+    font: 600 13.5px/1.6 var(--sans);
+    color: var(--blue);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    white-space: nowrap;
+  }
+  .dl:hover { background: var(--highlight); color: var(--ink); text-decoration-color: var(--ink); }
+  .table-notes {
+    margin: 16px 0 0;
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .table-notes p { margin: 0; }
+  .table-notes strong { color: var(--ink); }
+
+  /* ---------- Table of contents ---------- */
+  .toc { border-top: 2px solid var(--ink); }
+  .toc-item {
+    display: grid;
+    grid-template-columns: 48px 1fr 24px;
+    gap: 10px;
+    align-items: baseline;
+    padding: 15px 4px 15px 0;
+    border-bottom: 1px dashed var(--rule-dark);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .toc-num {
+    font: 700 11px/1.6 var(--mono);
+    color: var(--red);
+    letter-spacing: .03em;
+  }
+  .toc-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; }
+  .toc-title {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 1.25;
+    letter-spacing: -.01em;
+    color: var(--ink);
+  }
+  .toc-desc {
+    flex: 1 1 320px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--pencil);
+  }
+  .toc-arrow {
+    font: 700 16px/1 var(--mono);
+    color: var(--pencil);
+    text-align: right;
+    transition: transform .1s ease, color .1s ease;
+  }
+  .toc-item:hover .toc-title {
+    background: linear-gradient(180deg, transparent 62%, var(--highlight) 62%);
+  }
+  .toc-item:hover .toc-arrow { color: var(--blue); transform: translate(2px, -2px); }
+
+  /* ---------- Coupon ---------- */
+  .coupon {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 32px;
+    margin-top: 12px;
+    padding: 30px 28px 26px;
+    border: 2px dashed var(--rule-dark);
+    background: var(--paper-2);
+  }
+  .coupon::before {
+    content: "✂ cut along the dashes — or just click the button";
+    position: absolute;
+    top: -10px;
+    left: 22px;
+    padding: 0 8px;
+    background: var(--paper);
+    font: 700 10px/1.5 var(--mono);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--pencil);
+  }
+  .coupon-copy { flex: 1 1 420px; min-width: 0; }
+  .coupon-kicker {
+    margin: 0 0 6px;
+    font: 700 10.5px/1.5 var(--mono);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--blue);
+  }
+  .coupon h3 { margin: 0 0 8px; font-size: clamp(1.5rem, 2.8vw, 2rem); line-height: 1.15; letter-spacing: -.02em; }
+  .coupon p { margin: 0 0 18px; font-size: 15.5px; line-height: 1.55; color: var(--ink-soft); max-width: 62ch; }
+  .round-stamp {
+    flex: 0 0 auto;
+    width: 134px; height: 134px;
+    border-radius: 50%;
+    border: 2px solid var(--red);
+    box-shadow: inset 0 0 0 4px var(--paper-2), inset 0 0 0 5.5px var(--red);
+    color: var(--red);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center;
+    font: 700 10.5px/1.45 var(--mono);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    transform: rotate(7deg);
+    opacity: .82;
+    mix-blend-mode: multiply;
+  }
+  .round-stamp strong { font-size: 22px; line-height: 1.15; letter-spacing: -.01em; }
+
+  /* ---------- Footer ---------- */
   footer {
-    margin-top: 28px; padding: 26px 0 40px; border-top: 1px solid var(--line);
-    color: var(--muted); font-size: 13px;
+    margin-top: 60px;
+    padding-top: 16px;
+    border-top: 2px solid var(--ink);
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--ink-soft);
   }
-  footer p { margin: 0 0 8px; max-width: 850px; }
-  .sr-only {
-    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  .foot-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px 40px;
+    align-items: start;
   }
-  :focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 55%, transparent); outline-offset: 2px; border-radius: 6px; }
+  .foot-grid p { margin: 0; max-width: 70ch; }
+  .foot-links {
+    list-style: none;
+    margin: 0; padding: 0;
+    display: grid;
+    gap: 5px;
+    font: 700 10.5px/1.5 var(--mono);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .foot-bottom {
+    margin-top: 24px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--rule-dark);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 18px;
+    font: 600 10.5px/1.5 var(--mono);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--pencil);
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; padding-top: 32px; }
+    .figure { max-width: 430px; transform: rotate(-.5deg); }
+    .omr-grid { grid-template-columns: 1fr; }
+    .preview { max-width: 420px; }
+    .foot-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .mast-strip { grid-template-columns: 10px 1fr 10px; }
+    .mast-strip .mid { display: none; }
+    .block-head { grid-template-columns: auto 1fr; }
+    .block-tag { grid-column: 2; text-align: left; }
+  }
+  @media (max-width: 700px) {
+    .table-wrap { overflow: visible; }
+    table.ledger { display: block; min-width: 0; width: 100%; }
+    .ledger thead { display: none; }
+    .ledger tbody { display: block; }
+    .ledger tbody tr {
+      display: grid;
+      grid-template-columns: 56px minmax(0, 1fr) auto;
+      gap: 2px 12px;
+      align-items: center;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .ledger tbody tr:hover { background: transparent; }
+    .ledger td { padding: 0; border: 0; }
+    .ledger td.yr { grid-column: 1; grid-row: 1 / span 3; align-self: start; padding-top: 1px; font-size: 23px; }
+    .ledger td.qcount { grid-column: 2; grid-row: 1; }
+    .ledger td:nth-child(3) { grid-column: 3; grid-row: 1; justify-self: end; }
+    .ledger td:nth-child(4) { grid-column: 2 / -1; grid-row: 2; }
+    .ledger td:nth-child(5) { grid-column: 2 / -1; grid-row: 3; }
+  }
+  @media (max-width: 620px) {
+    body { font-size: 16.5px; }
+    .sheet { margin: 0; padding: 22px 18px 30px; box-shadow: none; }
+    .standfirst { font-size: 17px; }
+    .block { padding-top: 44px; }
+    .spec > div { grid-template-columns: 118px 1fr; gap: 10px; }
+    .spec dd { font-size: 15px; }
+    .toc-item { grid-template-columns: 34px 1fr 20px; }
+    .toc-title { font-size: 19.5px; }
+    .coupon { padding: 28px 18px 22px; }
+    .round-stamp { width: 112px; height: 112px; font-size: 9px; }
+    .round-stamp strong { font-size: 18px; }
+    .preview { max-width: 340px; }
+  }
+  @media (max-width: 420px) {
+    .round-stamp { display: none; }
+    .coupon::before { content: "✂ cut along the dashes"; left: 14px; }
+  }
 </style>
 </head>
 <body>
 
-<header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="#top">PGCET <span>MCA</span> Prep Kit</a>
-    <nav class="navlinks" aria-label="Page sections">
-      <a href="#omr">OMR sheet</a>
-      <a href="#papers">Papers &amp; keys</a>
-      <a href="#docs">Study guides</a>
-      <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep" target="_blank" rel="noopener">GitHub ↗</a>
-      <span class="pill">Unofficial study resource</span>
-    </nav>
-  </div>
-</header>
+<div class="sheet" id="top">
+  <a class="skip" href="#main">Skip to content</a>
 
-<main id="top">
-
-  <div class="hero">
-    <div class="wrap">
-      <span class="pill">Karnataka PGCET · MCA · 2027 aspirants</span>
-      <h1>Study what the actual<br>PGCET MCA papers ask.</h1>
-      <p class="lead">
-        A free, data-first prep kit built from <strong>five years of real question papers (2022–2026)</strong>
-        and the official KEA answer keys: topic-wise weightage, a block-based study plan,
-        and a printable KEA-style <strong>OMR practice sheet</strong>.
-      </p>
-      <div class="btns">
-        <a class="btn btn-primary" href="#omr">🖊️ Get the OMR sheet</a>
-        <a class="btn btn-ghost" href="#papers">📄 Papers &amp; answer keys</a>
-        <a class="btn btn-ghost" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep" target="_blank" rel="noopener">Open on GitHub ↗</a>
-      </div>
-
-      <div class="stats" role="list">
-        <div class="stat" role="listitem"><b>5 papers</b><span>2022–2026, with official keys</span></div>
-        <div class="stat" role="listitem"><b>100 Q · 100 marks</b><span>120 minutes (2024–2026 pattern)</span></div>
-        <div class="stat" role="listitem"><b>300 tagged Qs</b><span>topic counts from 2024–2026 papers</span></div>
-        <div class="stat" role="listitem"><b>0 negative marking</b><span>printed in 2025 &amp; 2026 bulletins</span></div>
-      </div>
+  <header class="masthead">
+    <div class="mast-strip">
+      <span class="reg-sq" aria-hidden="true"></span>
+      <span>Karnataka PGCET · MCA · unofficial study kit</span>
+      <span class="mid">2022–2026 papers · official keys · one printable OMR sheet</span>
+      <span class="reg-sq" aria-hidden="true"></span>
     </div>
-  </div>
 
-  <section id="omr">
-    <div class="wrap">
-      <h2>🖊️ Practice OMR sheet</h2>
-      <p class="sub">One A4 page, built from the OMR description in the 2025–2026 Information Bulletins and the 2026 MCA booklet cover — not a generic UPSC-style sheet.</p>
-
-      <div class="card omr-card">
-        <div>
-          <span class="pill">100 questions · 4 options each</span>
-          <h3>KEA-style PGCET MCA answer sheet</h3>
-          <p>Fields and numbering match what the PGCET papers and official keys actually use.</p>
-          <ul class="fields">
-            <li><strong>Register Number (PGCET No.)</strong> — 9 boxes + 0–9 shading circles</li>
-            <li><strong>Version Code</strong> — shade <strong>A1 / B1 / C1 / D1</strong> (copy from your paper cover)</li>
-            <li><strong>Booklet Serial Number</strong> — 6 boxes + 0–9 circles (e.g. <code>203445</code>)</li>
-            <li><strong>Subject: MCA</strong>, pre-marked</li>
-            <li><strong>100 questions × bubbles numbered 1–4</strong> (papers print options <code>(1)</code>–<code>(4)</code>)</li>
-            <li>Name boxes, marking guide, check-twice list, candidate &amp; invigilator signature boxes</li>
-          </ul>
-          <div class="btns">
-            <a class="btn btn-primary" href="https://raw.githubusercontent.com/YousufAIML/karnataka-pgcet-mca-prep/main/templates/PGCET-MCA-OMR-100Q-practice.pdf">⬇️ Download OMR sheet (PDF)</a>
-            <a class="btn btn-ghost btn-sm" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/templates/PGCET-MCA-OMR-100Q-practice.pdf" target="_blank" rel="noopener">Preview on GitHub ↗</a>
-          </div>
-          <div class="callout">
-            <strong>Unofficial practice replica</strong> — clearly labelled, with no KEA or Government emblems or logos. It is not an official answer sheet. The real OMR is a two-sheet carbon set.
-          </div>
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="kicker">No coaching notes. No generic advice.</p>
+        <h1>Study what the <span class="mark">actual papers</span> ask.</h1>
+        <p class="standfirst">
+          Five years of real PGCET MCA question papers (2022–2026), the official KEA answer keys,
+          and all 300 questions from 2024–2026 tagged by topic. No dates, no fixed timetable —
+          just where the 100 marks actually are, and a plan to take them.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-ink" href="#omr">Get the OMR sheet ↓</a>
+          <a class="btn btn-outline" href="#papers">Papers &amp; keys</a>
         </div>
-        <div>
-          <h3 style="margin-top:0">How to use it</h3>
+        <p class="hero-meta">Public repo · no login · works for 2027 aspirants</p>
+      </div>
+
+      <figure class="figure">
+        <div class="figure-label">
+          <span>Fig. 1 — the 2026 paper, mark by mark</span>
+          <span>100 bubbles = 100 marks</span>
+        </div>
+        <div class="bubbles" role="img" aria-label="100 OMR-style bubbles filled by section for the 2026 paper: Mathematics 30, Computer Awareness 25, Analytical Ability 15, General Awareness 20, General English 10.">
+          <span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span>
+          <span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span>
+          <span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span><span class="bubble math" aria-hidden="true"></span>
+          <span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span>
+          <span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span>
+          <span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble comp" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span>
+          <span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span><span class="bubble anal" aria-hidden="true"></span>
+          <span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span>
+          <span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span><span class="bubble ga" aria-hidden="true"></span>
+          <span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span><span class="bubble eng" aria-hidden="true"></span>
+        </div>
+        <ul class="legend" aria-label="Sections on the 2026 paper">
+          <li><span class="swatch math" aria-hidden="true"></span>Mathematics <b>30</b></li>
+          <li><span class="swatch comp" aria-hidden="true"></span>Computer Awareness <b>25</b></li>
+          <li><span class="swatch anal" aria-hidden="true"></span>Analytical Ability <b>15</b></li>
+          <li><span class="swatch ga" aria-hidden="true"></span>General Awareness <b>20</b></li>
+          <li><span class="swatch eng" aria-hidden="true"></span>General English <b>10</b></li>
+        </ul>
+        <figcaption>
+          One bubble = one mark on the 2026 paper. Counted question by question — all five years in
+          <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/topic-weights.md" target="_blank" rel="noopener">topic weights ↗</a>.
+        </figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 01 OMR -->
+    <section id="omr" class="block" aria-labelledby="omr-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">01</span>
+        <h2 id="omr-title">The OMR sheet</h2>
+        <span class="block-tag">100 Q × 4 options · one A4 page</span>
+      </div>
+      <p class="section-lead">
+        Built from the OMR rules in KEA's 2025–2026 Information Bulletins and the 2026 MCA booklet cover —
+        a 9-digit register number, version code A1–D1, 6-digit booklet serial, subject pre-marked, signatures
+        at the bottom. The bubbles are numbered 1–4 because the paper's options are (1)–(4), not A–D.
+      </p>
+
+      <div class="omr-grid">
+        <figure class="preview">
+          <img src="omr-preview.jpg" width="910" height="1287" loading="lazy"
+               alt="Preview of the one-page A4 PGCET MCA practice OMR sheet: candidate name boxes, 9-digit register number grid, version code A1 B1 C1 D1, booklet serial number, and 100 questions with four bubbles numbered 1 to 4.">
+          <span class="stamp">Unofficial replica<br>not a KEA sheet</span>
+          <figcaption>templates/PGCET-MCA-OMR-100Q-practice.pdf · 1 page · print at 100%</figcaption>
+        </figure>
+
+        <div class="omr-copy">
+          <dl class="spec">
+            <div><dt>Register number</dt><dd>9 boxes + 0–9 shading bubbles</dd></div>
+            <div><dt>Version code</dt><dd>A1 / B1 / C1 / D1 — copy it from your paper cover</dd></div>
+            <div><dt>Booklet serial</dt><dd>6 boxes + 0–9 bubbles (e.g. 203445)</dd></div>
+            <div><dt>Subject</dt><dd>MCA — pre-marked</dd></div>
+            <div><dt>Answers</dt><dd>100 questions × bubbles numbered 1–4, in four columns of 25</dd></div>
+            <div><dt>Print</dt><dd>A4 portrait · 100% / actual size · single-sided · B&amp;W is fine</dd></div>
+          </dl>
+
+          <div class="cta-row">
+            <a class="btn btn-ink" href="https://raw.githubusercontent.com/YousufAIML/karnataka-pgcet-mca-prep/main/templates/PGCET-MCA-OMR-100Q-practice.pdf">⬇ Download OMR PDF</a>
+            <a class="btn btn-outline" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/templates/PGCET-MCA-OMR-100Q-practice.pdf" target="_blank" rel="noopener">Preview on GitHub ↗</a>
+          </div>
+
+          <p class="subhead">Before the timer starts</p>
           <ol class="steps">
-            <li><strong>Print at 100% / actual size</strong>, A4 portrait, single-sided. Black &amp; white is fine. Check that all four corner registration squares are visible.</li>
-            <li><strong>Fill your details before the timer starts:</strong> 9-digit register number, 6-digit booklet serial, and the version code. Downloaded 2023–2026 papers are <strong>A1</strong>; the 2022 paper is <strong>B1</strong>.</li>
-            <li><strong>Use a blue or black ballpoint pen only.</strong> Completely darken one bubble — no ticks, crosses, dots, partial fills or whitener.</li>
-            <li><strong>Fill one block of 10 answers, then check the question numbers.</strong> Shade only one bubble per question — multiple marks get no marks. No negative marking (2025–2026): attempt all 100.</li>
-            <li><strong>Print a fresh sheet for every full mock and section test</strong>, and score with the matching version column of the official key.</li>
+            <li>Print at <strong>100% / actual size</strong>, A4 portrait, single-sided. Check that all four corner registration squares are visible.</li>
+            <li>Write and shade your <strong>register number</strong>, <strong>booklet serial</strong> and <strong>version code</strong>. The 2023–2026 papers are <strong>A1</strong>; 2022 is <strong>B1</strong>.</li>
+            <li><strong>Blue or black ballpoint pen only.</strong> Darken one bubble fully — no ticks, crosses, dots or whitener.</li>
+            <li>Fill <strong>one block of 10 answers</strong>, then check the question numbers. Multiple marks get no marks; there is no negative marking in 2025–2026, so attempt all 100.</li>
           </ol>
-          <p class="small" style="margin:14px 0 0">
-            Printable sheet: <span class="tag">templates/PGCET-MCA-OMR-100Q-practice.pdf</span><br>
-            Rebuild it yourself with <span class="tag">python tools/make_omr.py</span>
+
+          <p class="red-note">
+            <strong>Unofficial practice replica</strong> — no KEA or Government emblems or logos, and not an official
+            answer sheet. The real OMR is a two-sheet carbon set; this single sheet trains the same fields and habits.
+            Rebuild it with <code>python tools/make_omr.py</code>.
           </p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="papers">
-    <div class="wrap">
-      <h2>📄 Previous papers &amp; official keys</h2>
-      <p class="sub">Match the version code printed on the paper cover to the same column of the key. Keys and papers open on GitHub (view or download there).</p>
+    <!-- 02 Papers -->
+    <section id="papers" class="block" aria-labelledby="papers-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">02</span>
+        <h2 id="papers-title">Papers &amp; official keys</h2>
+        <span class="block-tag">2022–2026 · view or download on GitHub</span>
+      </div>
+      <p class="section-lead">
+        Match the version code printed on the paper cover to the same column of the official key.
+        2024–2026 papers have 100 questions × 1 mark; 2023 and 2022 have 80 questions (Part A 60 × 1, Part B 20 × 2).
+      </p>
 
-      <p class="scroll-hint">↔️ Swipe the table sideways on your phone to see the key links.</p>
       <div class="table-wrap">
-        <table>
+        <table class="ledger">
           <thead>
             <tr>
               <th scope="col">Year</th>
@@ -288,123 +741,172 @@
           </thead>
           <tbody>
             <tr>
-              <td class="year">2026</td>
-              <td>100 × 1 mark</td>
-              <td><span class="tag">A1</span></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2026.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></div></td>
-              <td><div class="links">
-                <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2026-official-key.pdf" target="_blank" rel="noopener">Key (official) ↗</a>
-                <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2026-revised-key.pdf" target="_blank" rel="noopener">Revised corrigendum ↗</a>
-              </div></td>
+              <td class="yr">2026</td>
+              <td class="qcount">100 × 1 mark</td>
+              <td><span class="vcode">A1</span></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2026.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></td>
+              <td><span class="links">
+                <a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2026-official-key.pdf" target="_blank" rel="noopener">Key ↗</a>
+                <a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2026-revised-key.pdf" target="_blank" rel="noopener">Revised corrigendum ↗</a>
+              </span></td>
             </tr>
             <tr>
-              <td class="year">2025</td>
-              <td>100 × 1 mark</td>
-              <td><span class="tag">A1</span></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2025.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></div></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2025-official-key.pdf" target="_blank" rel="noopener">Key (official) ↗</a></div></td>
+              <td class="yr">2025</td>
+              <td class="qcount">100 × 1 mark</td>
+              <td><span class="vcode">A1</span></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2025.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2025-official-key.pdf" target="_blank" rel="noopener">Key ↗</a></td>
             </tr>
             <tr>
-              <td class="year">2024</td>
-              <td>100 × 1 mark</td>
-              <td><span class="tag">A1</span></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2024.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></div></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2024-official-key.pdf" target="_blank" rel="noopener">Key (official) ↗</a></div></td>
+              <td class="yr">2024</td>
+              <td class="qcount">100 × 1 mark</td>
+              <td><span class="vcode">A1</span></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2024.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2024-official-key.pdf" target="_blank" rel="noopener">Key ↗</a></td>
             </tr>
             <tr>
-              <td class="year">2023</td>
-              <td>80 Q · Part A 60×1, Part B 20×2</td>
-              <td><span class="tag">A1</span></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2023.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></div></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2023-official-key.pdf" target="_blank" rel="noopener">Key (official) ↗</a></div></td>
+              <td class="yr">2023</td>
+              <td class="qcount">80 Q · Part A 60×1, B 20×2</td>
+              <td><span class="vcode">A1</span></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2023.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2023-official-key.pdf" target="_blank" rel="noopener">Key ↗</a></td>
             </tr>
             <tr>
-              <td class="year">2022</td>
-              <td>80 Q · Part A 60×1, Part B 20×2</td>
-              <td><span class="tag">B1</span></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2022.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></div></td>
-              <td><div class="links"><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2022-official-key.pdf" target="_blank" rel="noopener">Key (official) ↗</a></div></td>
+              <td class="yr">2022</td>
+              <td class="qcount">80 Q · Part A 60×1, B 20×2</td>
+              <td><span class="vcode">B1</span></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/papers/PGCET-MCA-2022.pdf" target="_blank" rel="noopener">Paper PDF ↗</a></td>
+              <td><a class="dl" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/answer-keys/PGCET-MCA-2022-official-key.pdf" target="_blank" rel="noopener">Key ↗</a></td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <p class="small" style="margin-top:12px">
-        <strong>2026 revised key (18-06-2026):</strong> the official key is KEA's main key dated 15-06-2026. KEA later issued a corrigendum for five A1 questions — Q15, Q84 and Q88 are <strong>GRACE</strong>; Q36 → 3; Q77 → 2. The 2022 paper is a scanned mirror and carries some pencil marks from a previous candidate — ignore them on your first attempt.
+      <div class="table-notes">
+        <p><strong>2026 revised key (18-06-2026):</strong> the main key in the table is KEA's key dated 15-06-2026. The corrigendum changes five A1 answers — Q15, Q84 and Q88 are <strong>GRACE</strong>; Q36 → 3; Q77 → 2.</p>
+        <p><strong>2022 note:</strong> the paper is a scanned mirror carrying some pencil marks from a previous candidate (ignore them); its key is official. Check <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a> for sources.</p>
+      </div>
+    </section>
+
+    <!-- 03 Guides -->
+    <section id="guides" class="block" aria-labelledby="guides-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">03</span>
+        <h2 id="guides-title">What to study — and what to skip</h2>
+        <span class="block-tag">built from the papers, not a timetable</span>
+      </div>
+      <p class="section-lead">
+        Five stages with concrete exit tests. Move on when you pass the test, not when a week ends —
+        pause for a month and pick up from your current stage. Every guide opens on GitHub.
       </p>
-    </div>
-  </section>
 
-  <section id="docs">
-    <div class="wrap">
-      <h2>🗺️ Study guides — built from the papers</h2>
-      <p class="sub">No dates, no fixed weekly timetable: advance through stages when you pass each exit test. Pause anytime and resume from your current stage.</p>
-
-      <div class="grid">
-        <a class="doc-card" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/study-plan.md" target="_blank" rel="noopener">
-          <b>🗺️ Study plan</b>
-          <span>Five block-based stages with exit tests, Core / Standard / Full tracks, session templates and a 4-week emergency plan.</span>
-          <em>Open guide ↗</em>
+      <div class="toc">
+        <a class="toc-item" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/study-plan.md" target="_blank" rel="noopener">
+          <span class="toc-num">01</span>
+          <span class="toc-main">
+            <span class="toc-title">Study plan</span>
+            <span class="toc-desc">Five stages with exit tests, Core / Standard / Full tracks, session templates, 4-week emergency plan.</span>
+          </span>
+          <span class="toc-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="doc-card" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/topic-weights.md" target="_blank" rel="noopener">
-          <b>📊 Topic weights</b>
-          <span>Section and topic counts from the 2024–2026 papers — what actually carries the marks.</span>
-          <em>Open guide ↗</em>
+        <a class="toc-item" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/topic-weights.md" target="_blank" rel="noopener">
+          <span class="toc-num">02</span>
+          <span class="toc-main">
+            <span class="toc-title">Topic weights</span>
+            <span class="toc-desc">Section and topic counts from 300 questions (2024–2026), plus subtopics that rarely appear.</span>
+          </span>
+          <span class="toc-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="doc-card" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/exam-pattern.md" target="_blank" rel="noopener">
-          <b>🎯 Exam pattern</b>
-          <span>Verified pattern facts, old vs new scheme, version codes and 2027 caveats.</span>
-          <em>Open guide ↗</em>
+        <a class="toc-item" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/exam-pattern.md" target="_blank" rel="noopener">
+          <span class="toc-num">03</span>
+          <span class="toc-main">
+            <span class="toc-title">Exam pattern</span>
+            <span class="toc-desc">Verified pattern facts, old vs new scheme, version codes and what to re-check for 2027.</span>
+          </span>
+          <span class="toc-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="doc-card" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/exam-day.md" target="_blank" rel="noopener">
-          <b>⚡ Exam-day strategy</b>
-          <span>The 3-pass method, OMR rules and the last-10-minutes checklist.</span>
-          <em>Open guide ↗</em>
+        <a class="toc-item" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/exam-day.md" target="_blank" rel="noopener">
+          <span class="toc-num">04</span>
+          <span class="toc-main">
+            <span class="toc-title">Exam-day strategy</span>
+            <span class="toc-desc">The 3-pass method, OMR rules and the last-10-minutes checklist.</span>
+          </span>
+          <span class="toc-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="doc-card" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/resources.md" target="_blank" rel="noopener">
-          <b>🔗 Free resources</b>
-          <span>Official KEA links, syllabus sources and free material for the concepts.</span>
-          <em>Open guide ↗</em>
+        <a class="toc-item" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/resources.md" target="_blank" rel="noopener">
+          <span class="toc-num">05</span>
+          <span class="toc-main">
+            <span class="toc-title">Free resources</span>
+            <span class="toc-desc">Official KEA links, syllabus sources and free material for the concepts.</span>
+          </span>
+          <span class="toc-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="doc-card" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/data/question_topics_2024_2026.csv" target="_blank" rel="noopener">
-          <b>🧾 Per-question topic data</b>
-          <span>One row per question for 2024–2026 (year, qno, section, topic) — the source of truth behind the counts.</span>
-          <em>Open CSV ↗</em>
+        <a class="toc-item" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/data/question_topics_2024_2026.csv" target="_blank" rel="noopener">
+          <span class="toc-num">06</span>
+          <span class="toc-main">
+            <span class="toc-title">Per-question tags (CSV)</span>
+            <span class="toc-desc">All 300 tagged questions — year, qno, section, topic — the source of truth behind every count.</span>
+          </span>
+          <span class="toc-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="download">
-    <div class="wrap">
-      <div class="download-all">
-        <div>
-          <h3>📥 Get everything in one download</h3>
-          <p>Papers, official keys, syllabus and Information Bulletins, study docs, templates, tools and the OMR sheet — public, no login needed. Official PDFs belong to KEA; the rest is MIT-licensed.</p>
-        </div>
-        <div class="btns">
-          <a class="btn btn-primary" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/archive/refs/heads/main.zip">⬇️ Download repo (ZIP)</a>
-          <a class="btn btn-ghost" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </div>
+    <!-- 04 Kit -->
+    <section id="kit" class="block" aria-labelledby="kit-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">04</span>
+        <h2 id="kit-title">Take the whole kit</h2>
+        <span class="block-tag">public · no login · share the link</span>
       </div>
+
+      <div class="coupon">
+        <div class="coupon-copy">
+          <p class="coupon-kicker">One ZIP · everything below</p>
+          <h3>Papers, keys, syllabus, OMR sheet and tools.</h3>
+          <p>
+            5 question papers · 6 keys (including the 2026 revised corrigendum) · MCA syllabi and both
+            Information Bulletins · OMR PDF + generator · CSV trackers and study docs.
+            Official PDFs belong to KEA; everything else is MIT-licensed.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-ink" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/archive/refs/heads/main.zip">⬇ Download ZIP</a>
+            <a class="btn btn-outline" href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep" target="_blank" rel="noopener">Open on GitHub ↗</a>
+          </div>
+        </div>
+        <span class="round-stamp" aria-hidden="true">
+          <span>2022–2026</span>
+          <strong>5 years</strong>
+          <span>real papers</span>
+        </span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="foot-grid">
+      <p>
+        <strong>Unofficial study resource.</strong> Not affiliated with the Karnataka Examinations Authority (KEA)
+        or the Government of Karnataka. Question papers, answer keys, syllabi and Information Bulletins belong
+        to KEA and are reproduced here for study and practice. The OMR sheet is an unofficial practice replica,
+        not an official answer sheet. Always verify the exam date, mode, pattern and syllabus in the official
+        <strong>2027 Information Bulletin</strong> before relying on any detail here.
+      </p>
+      <ul class="foot-links">
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep" target="_blank" rel="noopener">GitHub repo ↗</a></li>
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/README.md" target="_blank" rel="noopener">README ↗</a></li>
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/NOTICE.md" target="_blank" rel="noopener">Sources &amp; NOTICE ↗</a></li>
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/LICENSE" target="_blank" rel="noopener">License (MIT) ↗</a></li>
+      </ul>
     </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <p>
-      <strong>Unofficial study resource.</strong> Not affiliated with the Karnataka Examinations Authority (KEA) or the Government of Karnataka.
-      Question papers, answer keys and Information Bulletins belong to KEA and are reproduced for study and practice; see
-      <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a>.
-      The OMR practice sheet is an unofficial replica, not an official answer sheet.
-    </p>
-    <p>
-      Always verify the exam date, mode, pattern and syllabus in the official <strong>2027 Information Bulletin</strong> before relying on any detail here.
-    </p>
-  </div>
-</footer>
+    <div class="foot-bottom">
+      <span>PGCET MCA Prep Kit</span>
+      <span>Papers © KEA · everything else MIT</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</div>
 
 </body>
 </html>
