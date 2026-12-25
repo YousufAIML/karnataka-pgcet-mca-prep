@@ -266,3 +266,7 @@ Corrections and new-year papers are welcome — see [`CONTRIBUTING.md`](CONTRIBU
 This is an unofficial study resource. It is **not affiliated with KEA** or the Government of Karnataka. Question papers and answer keys belong to KEA and are reproduced here for study and practice; see [`NOTICE.md`](NOTICE.md) for attribution and takedown contact.
 
 Always verify the exam date, mode and syllabus in the official **2027 Information Bulletin** before relying on any detail here.
+
+---
+
+**Maintained by Mohammed Yousuf** — [LinkedIn](https://www.linkedin.com/in/yousufaiml) · [GitHub](https://github.com/YousufAIML)

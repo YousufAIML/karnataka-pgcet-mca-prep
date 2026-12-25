@@ -24,3 +24,7 @@ The per-question topic tags in `data/question_topics_2024_2026.csv`, the topic t
 ## Disclaimer
 
 This is an unofficial, volunteer study resource. It is not affiliated with, endorsed by, or connected to KEA or the Government of Karnataka. Exam pattern, mode, dates and syllabus can change; always verify with the latest official Information Bulletin.
+
+## Maintainer
+
+This repository is maintained by **Mohammed Yousuf** — [LinkedIn](https://www.linkedin.com/in/yousufaiml) · [GitHub](https://github.com/YousufAIML).
