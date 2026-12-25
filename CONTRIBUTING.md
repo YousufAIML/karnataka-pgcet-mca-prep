@@ -8,6 +8,7 @@ Thanks for helping. This is a study resource for Karnataka PGCET MCA candidates,
 2. **Fixing a topic tag** — if a question is in the wrong topic, open an issue with the year and question number. Edit `data/question_topics_2024_2026.csv` (one row per question, 2024–2026): it is the source of truth behind `data/topic_tally_2024_2026.csv`, `data/section_weights.csv` and the tables in `docs/topic-weights.md`.
 3. **Improving the parser** — some scanned pages OCR badly; see `tools/analyze_papers.py`.
 4. **Docs** — clearer wording, a new free resource, or a fix to a broken link.
+5. **OMR sheet** — if you change `tools/make_omr.py`, rebuild `templates/PGCET-MCA-OMR-100Q-practice.pdf` (`python tools/make_omr.py`) and check the render before opening a PR.
 
 ## How to contribute
 

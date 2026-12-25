@@ -38,11 +38,14 @@ Do not leave anything blank. When guessing:
 
 ## OMR rules (2024–2026 mode)
 
+Practice on the repo's [KEA-style OMR sheet](../templates/PGCET-MCA-OMR-100Q-practice.pdf) — 9-digit Register Number, Version Code **A1/B1/C1/D1**, 6-digit booklet serial, and 100 questions with bubbles numbered **1–4** (the paper's options are `(1)`–`(4)`, not A–D). Print at **100% / actual size**, A4 portrait, single-sided. Before the timer starts, fill the register number and shade the version code printed on the booklet cover (`A1` for every downloaded paper except 2022, which is `B1`).
+
 - Fill **one block of 10 answers, then verify the question numbers** before continuing.
 - After every block, check that the answer you marked belongs to that question number, not the previous one.
 - Keep the version code (A1/B1/etc.) visible on the sheet. Check it in the first and last 5 minutes.
 - Use a dark blue/black ballpoint pen; do not use whitener; do not fold the sheet.
 - Mark the question numbers you want to revisit in the **question paper margin**, not on the OMR sheet.
+- Multiple marks against one question get **no marks**, and stray ink dots are read as answers. The real OMR is a two-sheet carbon set (you keep the bottom replica); the practice sheet is a single replica — train the same habits.
 
 ## If the 2027 exam is computer-based (CBT)
 

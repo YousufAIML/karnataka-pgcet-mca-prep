@@ -55,7 +55,7 @@ If a stage's exit test fails, do not move on. Spend extra hours on the weakest t
 
 ### Stage 0 · Baseline (2–4 hrs)
 
-1. Cover the phone; sit the 2024 paper in one 120-minute block if possible. Mark a small dot next to every guess.
+1. Cover the phone; sit the 2024 paper in one 120-minute block on a printed [practice OMR sheet](../templates/PGCET-MCA-OMR-100Q-practice.pdf) (A4, 100% / actual size, single-sided). Mark a small dot next to every guess.
 2. Score with the A1 key. Record **per-section** correct counts, not just the total.
 3. Tag every wrong answer: **C** (concept), **S** (silly), **G** (guess), **T** (time).
 4. Fill `templates/mock-tracker.csv` and `templates/syllabus-checklist.csv` (set each topic to *not started*).
@@ -131,7 +131,7 @@ The only stage where the calendar matters slightly: **at least 4 full mocks, spa
 
 For every mock:
 
-1. 120 minutes. No notes, no phone.
+1. 120 minutes. No notes, no phone. Print a fresh [practice OMR sheet](../templates/PGCET-MCA-OMR-100Q-practice.pdf) for every mock.
 2. Score and fill `mock-tracker.csv` per section.
 3. **Spend at least as long analysing as testing** (120 min analysis per 120 min mock):
    - every wrong answer → error log with concept, mistake type, redo date;

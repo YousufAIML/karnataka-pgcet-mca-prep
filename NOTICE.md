@@ -19,6 +19,8 @@ Source notes:
 
 The per-question topic tags in `data/question_topics_2024_2026.csv`, the topic tallies in `data/topic_tally_2024_2026.csv`, the documents in `docs/`, the templates and the scripts are original work released under the MIT license (see `LICENSE`). The tags and counts were produced with AI assistance by reading the 2024–2026 papers and are provided for study planning. They are not official KEA statistics and involve judgment calls (see `data/README.md`).
 
+`templates/PGCET-MCA-OMR-100Q-practice.pdf` (built by `tools/make_omr.py`) is an original, unofficial practice sheet. Its fields and rules follow the OMR description in KEA's 2025–2026 Information Bulletins and the 2026 booklet cover, but it uses no KEA or Government emblems/logos and is **not** an official answer sheet.
+
 ## Disclaimer
 
 This is an unofficial, volunteer study resource. It is not affiliated with, endorsed by, or connected to KEA or the Government of Karnataka. Exam pattern, mode, dates and syllabus can change; always verify with the latest official Information Bulletin.

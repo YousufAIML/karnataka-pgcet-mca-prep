@@ -16,6 +16,8 @@ Everything in this repo is enough for the analysis and the practice papers. The 
 
 Local copies are in `syllabus/`.
 
+**Practice OMR sheet (local, unofficial):** [`templates/PGCET-MCA-OMR-100Q-practice.pdf`](../templates/PGCET-MCA-OMR-100Q-practice.pdf) — A4 KEA-style sheet for full mocks and section tests (print at 100% / actual size, single-sided; rules and fields are in the [README](../README.md#omr-practice-sheet)). Rebuild it with `python tools/make_omr.py`.
+
 **Before the exam, verify in the 2027 Information Bulletin:**
 
 1. Exam date, time and reporting time.

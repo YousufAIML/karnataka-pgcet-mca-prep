@@ -20,6 +20,7 @@ A data-first prep kit for the **Karnataka PGCET MCA** exam, built from **five ye
   <a href="#exam-at-a-glance"><b>🎯 Exam at a glance</b></a> &nbsp;·&nbsp;
   <a href="#quick-start"><b>🚀 Quick start</b></a> &nbsp;·&nbsp;
   <a href="#study-plan"><b>🗺️ Study plan</b></a> &nbsp;·&nbsp;
+  <a href="#omr-practice-sheet"><b>🖊️ OMR sheet</b></a> &nbsp;·&nbsp;
   <a href="#papers-and-keys"><b>📄 Papers &amp; keys</b></a>
 </p>
 
@@ -79,7 +80,7 @@ Most PGCET advice is generic. This repo counts what the papers actually ask — 
 
 | Step | What to do | Open |
 |:---:|---|---|
-| **1** | **Take the diagnostic.** Print or open the 2024 paper, set a **120-minute timer**, attempt all 100 questions. Score with the **A1** column of the 2024 key. | [`2024 paper`](papers/PGCET-MCA-2024.pdf) · [`2024 key`](answer-keys/PGCET-MCA-2024-official-key.pdf) |
+| **1** | **Take the diagnostic.** Print the [practice OMR sheet](templates/PGCET-MCA-OMR-100Q-practice.pdf) and the 2024 paper, set a **120-minute timer**, attempt all 100 questions. Score with the **A1** column of the 2024 key. | [`OMR sheet`](templates/PGCET-MCA-OMR-100Q-practice.pdf) · [`2024 paper`](papers/PGCET-MCA-2024.pdf) · [`2024 key`](answer-keys/PGCET-MCA-2024-official-key.pdf) |
 | **2** | **Find your starting stage** from your score band. | [`Where do I start?`](docs/study-plan.md#where-do-i-start) |
 | **3** | **Pick a track** — Core, Standard or Full — and log every session + mock. | [`Study plan`](docs/study-plan.md) · [`templates/`](templates/) |
 
@@ -115,8 +116,8 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 | 📚 [`syllabus/`](syllabus/) | MCA syllabi + 2025 and 2026 Information Bulletins |
 | 🧭 [`docs/`](docs/) | [Exam pattern](docs/exam-pattern.md) · [Topic weights](docs/topic-weights.md) · [Study plan](docs/study-plan.md) · [Exam-day strategy](docs/exam-day.md) · [Free resources](docs/resources.md) |
 | 📊 [`data/`](data/) | [Per-question tags](data/question_topics_2024_2026.csv) (source of truth) · [Topic tally](data/topic_tally_2024_2026.csv) · [Section weights](data/section_weights.csv) · [All 460 questions](data/questions_v2.csv) · [Data notes](data/README.md) |
-| 📋 [`templates/`](templates/) | [Syllabus checklist](templates/syllabus-checklist.csv) · [Mock tracker](templates/mock-tracker.csv) · [Error log](templates/error-log.csv) · [Session log](templates/session-log.csv) |
-| 🛠️ [`tools/`](tools/) | OCR, parser, rough auto weights and [`verify_tally.py`](tools/verify_tally.py) |
+| 📋 [`templates/`](templates/) | [Practice OMR sheet](templates/PGCET-MCA-OMR-100Q-practice.pdf) (100 Q, A4, print at 100%) · [Syllabus checklist](templates/syllabus-checklist.csv) · [Mock tracker](templates/mock-tracker.csv) · [Error log](templates/error-log.csv) · [Session log](templates/session-log.csv) |
+| 🛠️ [`tools/`](tools/) | OCR, parser, rough auto weights, [`make_omr.py`](tools/make_omr.py) (rebuilds the OMR sheet) and [`verify_tally.py`](tools/verify_tally.py) |
 
 <details>
 <summary><b>📁 Full file tree</b></summary>
@@ -141,11 +142,13 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 │   ├── questions_v2.csv               all 460 questions parsed from OCR (text is raw OCR; auto-tags are rough)
 │   └── summary.json                   parse report
 ├── templates/
+│   ├── PGCET-MCA-OMR-100Q-practice.pdf  KEA-style practice OMR — 100 Q, A4, print at 100%
 │   ├── syllabus-checklist.csv      broad syllabus checklist — includes some subtopics not asked in 2024–26
 │   ├── mock-tracker.csv            scores per section
 │   ├── error-log.csv               3/7/21-day revision
 │   └── session-log.csv             resume after any break
 └── tools/
+    ├── make_omr.py            builds templates/PGCET-MCA-OMR-100Q-practice.pdf (PyMuPDF only)
     ├── ocr_papers.py          PDF → text (RapidOCR)
     ├── analyze_papers.py      parse + auto-classify questions
     ├── topic_weights.py       section/topic matrices (auto)
@@ -176,6 +179,30 @@ Match the version code printed at the top-right of the paper to the same column 
 
 ---
 
+## OMR practice sheet
+
+**[Print the KEA-style practice OMR sheet →](templates/PGCET-MCA-OMR-100Q-practice.pdf)** — one A4 page, built from the OMR description in the 2025–2026 Information Bulletins and the 2026 MCA booklet cover. It is not a generic UPSC-style sheet: the fields and labels match what the PGCET papers and keys actually use.
+
+| Field on the sheet | What to enter | Where it comes from |
+|---|---|---|
+| **Register Number (PGCET No.)** | 9 boxes + `0–9` circles to shade | 2026 booklet cover ("MENTION YOUR REGISTER NUMBER" row has 9 boxes) |
+| **Version Code** | Shade **A1 / B1 / C1 / D1** — copy the code printed on the paper cover | 2026 booklet + official answer-key columns |
+| **Booklet Serial Number** | 6 boxes + `0–9` circles (e.g. `203445` on the 2026 cover) | 2026 booklet cover |
+| **Subject** | **MCA**, pre-marked | Bulletin: "the space meant for the subject would have been pre-marked" |
+| **Answers** | 100 questions × 4 bubbles numbered **1–4** | The paper's options are `(1)`–`(4)`, not A–D — see the 2026 booklet "correct method" diagram |
+
+**How to use it**
+
+1. Print at **100% / actual size**, A4 portrait, **single-sided**. Black & white is fine. Print one test copy and check that all four black corner squares are visible.
+2. Before starting the mock, write and shade your 9-digit register number, copy the 6-digit serial from the paper cover, and shade the version code. **The downloaded 2024–2026 papers are A1** (2022 is B1) — shade that code and score with the same column of the key.
+3. Use a **blue or black ballpoint pen** only. Fill **one block of 10 answers, then check the question numbers** before moving on.
+4. Attempt all 100 — there is no negative marking in 2025 and 2026. Never leave a blank, and never double-mark: multiple marks on one question get no marks.
+5. Print a **fresh sheet for every full mock and section test**, and keep used sheets to re-check against the key.
+
+<sub>This is an **unofficial practice replica** (clearly labelled, no KEA emblems or logos), not an official answer sheet. The real OMR is a two-sheet carbon set and the invigilator returns the bottom replica; this single sheet trains the same fields and marking habits. Rebuild it with `python tools/make_omr.py`.</sub>
+
+---
+
 ## What is verified — and what is not
 
 | Type | In this repo | Trust level |
@@ -183,6 +210,7 @@ Match the version code printed at the top-right of the paper to the same column 
 | ✅ **Official KEA documents** | `papers/`, `answer-keys/`, `syllabus/` | Real KEA files, unmodified* |
 | 📊 **Topic counts** | [`data/question_topics_2024_2026.csv`](data/question_topics_2024_2026.csv) + the tables in [`docs/topic-weights.md`](docs/topic-weights.md) | Counted question by question from the papers — **not official KEA statistics** |
 | 🧭 **Estimates** | Study hours, score bands, targets, expected 2027 ranges | Planning judgment — not data |
+| 🖊️ **OMR practice sheet** | [`templates/PGCET-MCA-OMR-100Q-practice.pdf`](templates/PGCET-MCA-OMR-100Q-practice.pdf) | Unofficial replica — fields from the 2025–2026 bulletins and 2026 booklet cover, not a KEA file |
 | ❌ **Not here** | Cutoffs, ranks, seat matrices, fees, counselling dates | Not collected — verify on KEA's website |
 
 <sub>* Two documented mirror exceptions: the 2022 paper is a scanned mirror (its key is official), and the 2026–27 syllabus is a third-party mirror (watermarked `studyriserr.com`). See [`NOTICE.md`](NOTICE.md).</sub>
@@ -206,6 +234,7 @@ pip install -r requirements.txt
 python ocr_papers.py        # PDFs -> ocr/ (113 pages, cached)
 python analyze_papers.py    # ocr/ -> data/questions_v2.csv
 python topic_weights.py     # rough auto-classified section/topic matrices
+python make_omr.py          # rebuild templates/PGCET-MCA-OMR-100Q-practice.pdf
 ```
 
 To verify the per-question topic data (standard library only):
