@@ -116,7 +116,7 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 | 📄 [`papers/`](papers/) | 5 real question papers (2022–2026) |
 | 🔑 [`answer-keys/`](answer-keys/) | Official KEA answer keys + the 2026 revised-key corrigendum |
 | 📚 [`syllabus/`](syllabus/) | MCA syllabi + 2025 and 2026 Information Bulletins |
-| 🧭 [`docs/`](docs/) | 🌐 [Landing page](https://yousufaiml.github.io/karnataka-pgcet-mca-prep/) · [PGCET vs NIMCET roadmap](docs/roadmap.html) · [Exam pattern](docs/exam-pattern.md) · [Topic weights](docs/topic-weights.md) · [Study plan](docs/study-plan.md) · [Exam-day strategy](docs/exam-day.md) · [Free resources](docs/resources.md) |
+| 🧭 [`docs/`](docs/) | 🌐 [Landing page](https://yousufaiml.github.io/karnataka-pgcet-mca-prep/) · [PGCET vs NIMCET roadmap](docs/roadmap.html) · [Community tips](docs/community-tips.md) · [Exam pattern](docs/exam-pattern.md) · [Topic weights](docs/topic-weights.md) · [Study plan](docs/study-plan.md) · [Exam-day strategy](docs/exam-day.md) · [Free resources](docs/resources.md) |
 | 📊 [`data/`](data/) | [Per-question tags](data/question_topics_2024_2026.csv) (source of truth) · [Topic tally](data/topic_tally_2024_2026.csv) · [Section weights](data/section_weights.csv) · [All 460 questions](data/questions_v2.csv) · [Data notes](data/README.md) |
 | 📋 [`templates/`](templates/) | [Practice OMR sheet](templates/PGCET-MCA-OMR-100Q-practice.pdf) (100 Q, A4, print at 100%) · [Syllabus checklist](templates/syllabus-checklist.csv) · [Mock tracker](templates/mock-tracker.csv) · [Error log](templates/error-log.csv) · [Session log](templates/session-log.csv) |
 | 🛠️ [`tools/`](tools/) | OCR, parser, rough auto weights, [`make_omr.py`](tools/make_omr.py) (rebuilds the OMR sheet) and [`verify_tally.py`](tools/verify_tally.py) |
@@ -133,6 +133,7 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 ├── docs/
 │   ├── index.html          GitHub Pages landing page (yousufaiml.github.io/karnataka-pgcet-mca-prep)
 │   ├── roadmap.html        interactive PGCET vs NIMCET roadmap, route picker and checklist
+│   ├── community-tips.md   rank holder advice with context, credit and paper fact-checks
 │   ├── exam-pattern.md     verified pattern, old vs new
 │   ├── topic-weights.md    real section and topic counts
 │   ├── study-plan.md       block-based plan, no dates
