@@ -1,0 +1,1214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4efe3">
+<title>PGCET vs NIMCET Roadmap — Karnataka MCA Prep Kit</title>
+<meta name="description" content="Interactive roadmap for Karnataka MCA aspirants: what PGCET MCA and NIMCET are, which route fits you, phase-wise study plans, a saved checklist and a short trusted resource shelf.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f4efe3'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%2315181f' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23173ea5'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --paper: #f4efe3;
+    --paper-2: #fbf8f0;
+    --ink: #15181f;
+    --ink-soft: #383d45;
+    --pencil: #625d52;
+    --rule: #cfc6b2;
+    --rule-dark: #9a917d;
+    --blue: #173ea5;
+    --blue-deep: #0f2d7e;
+    --red: #b3261e;
+    --highlight: #ffe27a;
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    --mono: "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; color-scheme: light; }
+  body {
+    margin: 0;
+    background-color: #ded5c2;
+    background-image: radial-gradient(rgba(52, 42, 22, .13) .7px, transparent .8px);
+    background-size: 9px 9px;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--highlight); color: var(--ink); }
+  a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--blue-deep); }
+  .skip { position: absolute; left: -9999px; top: 0; }
+  .skip:focus {
+    left: 12px; top: 12px; z-index: 30; padding: 10px 14px;
+    background: var(--ink); color: var(--paper-2); font: 700 12px var(--mono);
+  }
+  .sheet {
+    max-width: 1120px;
+    margin: 26px auto 46px;
+    padding: clamp(24px, 4.2vw, 58px);
+    background-color: var(--paper);
+    background-image: radial-gradient(rgba(72, 60, 34, .06) .7px, transparent .8px);
+    background-size: 14px 14px;
+    box-shadow: 0 0 0 1px rgba(60, 48, 25, .16), 0 26px 50px -28px rgba(42, 32, 12, .5);
+  }
+  .mast-strip {
+    display: grid;
+    grid-template-columns: 10px auto 1fr 10px;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--rule-dark);
+    font: 700 10.5px/1.4 var(--mono);
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .mast-strip .mid { text-align: right; color: var(--pencil); font-weight: 600; }
+  .mast-strip a { color: inherit; }
+  .reg-sq { width: 10px; height: 10px; background: var(--ink); display: block; }
+
+  .hero { padding: 38px 0 6px; max-width: 900px; }
+  .kicker {
+    margin: 0;
+    font: 700 11.5px/1.5 var(--mono);
+    letter-spacing: .11em;
+    text-transform: uppercase;
+    color: var(--red);
+  }
+  h1 {
+    margin: 14px 0 18px;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(2.5rem, 5.6vw, 4.5rem);
+    line-height: 1.02;
+    letter-spacing: -.03em;
+    text-wrap: balance;
+  }
+  .mark {
+    background: linear-gradient(180deg, transparent 59%, var(--highlight) 59%, var(--highlight) 93%, transparent 93%);
+    padding: 0 .04em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .standfirst {
+    margin: 0 0 22px;
+    max-width: 68ch;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 18px;
+    border: 2px solid var(--ink);
+    font: 700 12px/1.2 var(--mono);
+    letter-spacing: .03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: transform .08s ease, box-shadow .08s ease, background-color .12s ease;
+  }
+  .btn-ink { background: var(--ink); color: var(--paper-2); box-shadow: 4px 4px 0 var(--blue); }
+  .btn-ink:hover { color: var(--paper-2); background: #000; transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var(--blue); }
+  .btn-ink:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--blue); }
+  .btn-outline { background: transparent; color: var(--ink); box-shadow: 4px 4px 0 var(--rule-dark); }
+  .btn-outline:hover { color: var(--ink); background: var(--paper-2); transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var(--rule-dark); }
+  .btn-outline:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--rule-dark); }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+  .quick-nav {
+    display: flex; flex-wrap: wrap; gap: 8px 18px;
+    margin-top: 26px; padding: 12px 0 0;
+    border-top: 1px solid var(--rule-dark);
+    font: 700 10.5px/1.5 var(--mono);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+  .quick-nav a { color: var(--ink-soft); text-decoration: none; }
+  .quick-nav a:hover { color: var(--blue); text-decoration: underline; }
+
+  main { display: block; }
+  .block { padding-top: 54px; }
+  .block-head {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 14px;
+    padding-top: 14px;
+    border-top: 2px solid var(--ink);
+  }
+  .qno {
+    width: 36px; height: 36px;
+    border: 2px solid var(--ink);
+    border-radius: 50%;
+    display: inline-grid; place-items: center;
+    font: 700 11px/1 var(--mono);
+    letter-spacing: .02em;
+  }
+  h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(1.75rem, 3.4vw, 2.45rem);
+    line-height: 1.1;
+    letter-spacing: -.02em;
+  }
+  .block-tag {
+    font: 600 10.5px/1.5 var(--mono);
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--pencil);
+    text-align: right;
+  }
+  .section-lead {
+    margin: 14px 0 24px;
+    max-width: 74ch;
+    font-size: 17px;
+    color: var(--ink-soft);
+  }
+  h3 { font-family: var(--serif); font-weight: 700; letter-spacing: -.01em; }
+  .subhead {
+    margin: 26px 0 10px;
+    font: 700 11px/1.5 var(--mono);
+    letter-spacing: .11em;
+    text-transform: uppercase;
+    color: var(--pencil);
+  }
+
+  /* ---------- What are they ---------- */
+  .exam-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  .exam-card {
+    padding: 22px 22px 20px;
+    border: 1.5px solid var(--ink);
+    background: var(--paper-2);
+    box-shadow: 5px 5px 0 var(--rule-dark);
+  }
+  .exam-card.pgcet { box-shadow: 5px 5px 0 var(--blue); }
+  .exam-card.nimcet { box-shadow: 5px 5px 0 var(--red); }
+  .exam-kicker {
+    margin: 0 0 6px;
+    font: 700 10.5px/1.5 var(--mono);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--pencil);
+  }
+  .exam-card h3 { margin: 0 0 8px; font-size: 25px; line-height: 1.15; }
+  .exam-card p { margin: 0 0 12px; font-size: 15.5px; line-height: 1.55; color: var(--ink-soft); }
+  .exam-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 14.5px; line-height: 1.5; }
+  .exam-card li { padding-left: 16px; position: relative; color: var(--ink-soft); }
+  .exam-card li::before {
+    content: ""; position: absolute; left: 0; top: .55em;
+    width: 6px; height: 6px; background: var(--ink); border-radius: 50%;
+  }
+  .exam-card li strong { color: var(--ink); }
+
+  /* ---------- Tables ---------- */
+  .table-wrap { overflow-x: auto; }
+  table.ledger {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  .ledger th {
+    padding: 0 12px 9px;
+    border-bottom: 2px solid var(--ink);
+    font: 700 10.5px/1.4 var(--mono);
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--pencil);
+    white-space: nowrap;
+  }
+  .ledger td {
+    padding: 12px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+    font-size: 15.5px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+  .ledger tbody tr:hover { background: var(--paper-2); }
+  .ledger td:first-child { color: var(--ink); font-weight: 700; }
+  .ledger .pg { color: var(--blue) !important; }
+  .ledger .nm { color: var(--red) !important; }
+  .table-notes {
+    margin: 16px 0 0;
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .table-notes p { margin: 0; }
+  .red-note {
+    margin: 22px 0 0;
+    padding: 2px 0 2px 14px;
+    border-left: 3px solid var(--red);
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .red-note strong { color: var(--red); }
+
+  /* ---------- Path selector ---------- */
+  .path-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 0 22px;
+  }
+  .path-btn {
+    appearance: none;
+    -webkit-appearance: none;
+    text-align: left;
+    font: inherit;
+    color: var(--ink);
+    background: var(--paper-2);
+    border: 2px solid var(--ink);
+    padding: 15px 16px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--rule-dark);
+    transition: transform .08s ease, box-shadow .08s ease, background-color .12s ease;
+  }
+  .path-btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--rule-dark); }
+  .path-btn[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper-2);
+    box-shadow: 4px 4px 0 var(--blue);
+  }
+  .path-btn strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.2;
+    letter-spacing: -.01em;
+  }
+  .path-btn span {
+    display: block;
+    margin-top: 4px;
+    font: 600 10.5px/1.45 var(--mono);
+    letter-spacing: .03em;
+    color: var(--pencil);
+  }
+  .path-btn[aria-pressed="true"] span { color: #d8d0bd; }
+  .path-summary {
+    margin: 0 0 18px;
+    padding: 14px 16px;
+    border-left: 3px solid var(--blue);
+    background: var(--paper-2);
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .path-summary strong { color: var(--ink); }
+  .timeline {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    counter-reset: phase;
+    border-top: 1.5px solid var(--ink);
+  }
+  .timeline li {
+    counter-increment: phase;
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px dashed var(--rule-dark);
+  }
+  .timeline li::before {
+    content: counter(phase, decimal-leading-zero);
+    width: 34px; height: 34px;
+    border: 1.5px solid var(--ink);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font: 700 11px/1 var(--mono);
+    color: var(--ink);
+    margin-top: 1px;
+  }
+  .timeline h4 {
+    margin: 0 0 3px;
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.25;
+    letter-spacing: -.01em;
+  }
+  .timeline p { margin: 0; font-size: 15.5px; line-height: 1.55; color: var(--ink-soft); }
+  .phase-note {
+    margin: 14px 0 0;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--pencil);
+  }
+
+  /* ---------- Subject table ---------- */
+  .subject-table td { vertical-align: top; }
+
+  /* ---------- Checklist ---------- */
+  .check-panel {
+    border: 1.5px solid var(--ink);
+    background: var(--paper-2);
+    padding: 20px 22px 18px;
+    box-shadow: 5px 5px 0 var(--rule-dark);
+  }
+  .check-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px 18px;
+    margin-bottom: 10px;
+  }
+  .progress-label {
+    margin: 0;
+    font: 700 11px/1.5 var(--mono);
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .check-top button {
+    appearance: none;
+    border: 1.5px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+    padding: 7px 11px;
+    font: 700 10px/1.2 var(--mono);
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .check-top button:hover { background: var(--highlight); }
+  progress {
+    width: 100%;
+    height: 12px;
+    display: block;
+    margin: 0 0 16px;
+    accent-color: var(--blue);
+  }
+  .check-list { list-style: none; margin: 0; padding: 0; }
+  .check-list li {
+    padding: 9px 0;
+    border-top: 1px dashed var(--rule-dark);
+  }
+  .check-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 15.5px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+  .check-list input {
+    appearance: none;
+    -webkit-appearance: none;
+    flex: 0 0 auto;
+    width: 18px; height: 18px;
+    margin: 3px 0 0;
+    border: 1.5px solid var(--ink);
+    background: var(--paper-2);
+    cursor: pointer;
+    display: inline-grid;
+    place-items: center;
+  }
+  .check-list input::after {
+    content: "";
+    width: 9px; height: 9px;
+    background: var(--blue);
+    transform: scale(0);
+    transition: transform .08s ease;
+  }
+  .check-list input:checked::after { transform: scale(1); }
+  .check-list input:checked + span { text-decoration: line-through; text-decoration-color: var(--pencil); color: var(--pencil); }
+  .check-list input:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .check-note { margin: 12px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--pencil); }
+
+  /* ---------- Resource shelf ---------- */
+  .resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 32px;
+    border-top: 1.5px solid var(--ink);
+  }
+  .resource {
+    padding: 13px 0;
+    border-bottom: 1px dashed var(--rule-dark);
+  }
+  .resource h4 { margin: 0 0 3px; font-family: var(--serif); font-size: 18px; line-height: 1.25; }
+  .resource p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-soft); }
+  .resource a { font-weight: 600; }
+  .resource .tagline {
+    display: inline-block;
+    margin-left: 6px;
+    font: 700 9.5px/1.3 var(--mono);
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--pencil);
+    border: 1px solid var(--rule-dark);
+    padding: 2px 5px;
+    vertical-align: 1px;
+    white-space: nowrap;
+  }
+
+  /* ---------- Mistakes ---------- */
+  .mistakes {
+    border: 1.5px solid var(--ink);
+    background: var(--paper-2);
+    padding: 20px 22px;
+  }
+  .mistakes ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+  .mistakes li { position: relative; padding-left: 26px; font-size: 15.5px; line-height: 1.55; color: var(--ink-soft); }
+  .mistakes li::before {
+    content: "×";
+    position: absolute; left: 0; top: -.05em;
+    color: var(--red);
+    font: 700 18px/1.4 var(--mono);
+  }
+  .mistakes li strong { color: var(--ink); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    margin-top: 60px;
+    padding-top: 16px;
+    border-top: 2px solid var(--ink);
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+  .foot-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px 40px;
+    align-items: start;
+  }
+  .foot-grid p { margin: 0; max-width: 72ch; }
+  .foot-links {
+    list-style: none;
+    margin: 0; padding: 0;
+    display: grid;
+    gap: 5px;
+    font: 700 10.5px/1.5 var(--mono);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .foot-bottom {
+    margin-top: 24px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--rule-dark);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 18px;
+    font: 600 10.5px/1.5 var(--mono);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--pencil);
+  }
+
+  @media (max-width: 860px) {
+    .exam-grid, .resource-grid { grid-template-columns: 1fr; }
+    .path-grid { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .mast-strip { grid-template-columns: 10px 1fr 10px; }
+    .mast-strip .mid { display: none; }
+    .block-head { grid-template-columns: auto 1fr; }
+    .block-tag { grid-column: 2; text-align: left; }
+  }
+  @media (max-width: 700px) {
+    .table-wrap { overflow: visible; }
+    table.ledger { display: block; min-width: 0; width: 100%; }
+    .ledger thead { display: none; }
+    .ledger tbody { display: block; }
+    .ledger tbody tr {
+      display: grid;
+      grid-template-columns: 138px minmax(0, 1fr);
+      gap: 4px 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .ledger tbody tr:hover { background: transparent; }
+    .ledger td { padding: 0; border: 0; }
+    .ledger td:first-child { grid-column: 1; font-size: 13px; line-height: 1.45; }
+    .ledger td:nth-child(2) { grid-column: 2; }
+    .ledger td:nth-child(3) { grid-column: 1 / -1; padding-top: 4px; }
+    .ledger td:nth-child(4) { grid-column: 1 / -1; padding-top: 4px; }
+  }
+  @media (max-width: 620px) {
+    body { font-size: 16.5px; }
+    .sheet { margin: 0; padding: 22px 18px 30px; box-shadow: none; }
+    .standfirst { font-size: 17px; }
+    .block { padding-top: 44px; }
+    .exam-card { padding: 18px 16px; }
+    .check-panel, .mistakes { padding: 16px 15px; }
+    .timeline li { grid-template-columns: 36px minmax(0, 1fr); gap: 9px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sheet" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="mast-strip">
+      <span class="reg-sq" aria-hidden="true"></span>
+      <span>Karnataka MCA · PGCET &amp; NIMCET · community roadmap</span>
+      <span class="mid">Unofficial guide · verify 2027 official bulletins</span>
+      <span class="reg-sq" aria-hidden="true"></span>
+    </div>
+
+    <div class="hero">
+      <p class="kicker">Start with the right exam</p>
+      <h1>PGCET, NIMCET, or <span class="mark">both?</span></h1>
+      <p class="standfirst">
+        PGCET MCA is Karnataka's state-level MCA entrance exam. NIMCET is the national-level
+        exam for MCA seats in NITs and participating institutes. They are two different doors,
+        not two names for the same exam. Choose a route below to see a phase-wise plan, a saved
+        checklist and what to study first.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-ink" href="#route">Choose your route ↓</a>
+        <a class="btn btn-outline" href="index.html">← Prep kit home</a>
+      </div>
+      <nav class="quick-nav" aria-label="On this page">
+        <a href="#exams">01 What are they</a>
+        <a href="#route">02 Pick a route</a>
+        <a href="#subjects">03 Subjects</a>
+        <a href="#checklist">04 Checklist</a>
+        <a href="#resources">05 Resources</a>
+        <a href="#mistakes">06 Mistakes</a>
+        <a href="#sources">07 Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 01 Exams -->
+    <section id="exams" class="block" aria-labelledby="exams-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">01</span>
+        <h2 id="exams-title">The two exams in plain words</h2>
+        <span class="block-tag">Who runs it · who it opens</span>
+      </div>
+      <p class="section-lead">
+        Many Karnataka students hear only about PGCET because it is the usual route to state
+        colleges. If you have time, marks and the required Maths background, NIMCET is worth
+        knowing about too. It is not automatically better for everyone; it depends on your
+        target college, eligibility and how much time you can give.
+      </p>
+
+      <div class="exam-grid">
+        <article class="exam-card pgcet">
+          <p class="exam-kicker">State route · Karnataka</p>
+          <h3>PGCET MCA</h3>
+          <p>
+            Karnataka's state-level entrance exam, conducted by the Karnataka Examinations Authority
+            (KEA), for MCA seats in participating Karnataka colleges and universities.
+          </p>
+          <ul>
+            <li><strong>Recent pattern:</strong> 100 questions in 120 minutes, OMR.</li>
+            <li><strong>Marking:</strong> +1 per correct answer, no negative marking (2025–2026 booklets).</li>
+            <li><strong>Sections:</strong> Mathematics, Computer Awareness, Analytical Ability, General Awareness, English.</li>
+            <li><strong>Maths level:</strong> PUC-level, but still the largest section.</li>
+            <li><strong>Good fit if:</strong> you want Karnataka state colleges or prefer the no-negative OMR route.</li>
+          </ul>
+        </article>
+
+        <article class="exam-card nimcet">
+          <p class="exam-kicker">National route · NITs</p>
+          <h3>NIMCET</h3>
+          <p>
+            The national-level MCA entrance exam for NITs and other participating institutes.
+            For Karnataka students, NITK Surathkal is one of the NIT options.
+          </p>
+          <ul>
+            <li><strong>Recent pattern:</strong> 120 questions in 120 minutes, computer-based test.</li>
+            <li><strong>Marking:</strong> +4 per correct answer and −1 for a wrong answer in recent pattern.</li>
+            <li><strong>Sections:</strong> Mathematics, Reasoning, English, Computer Awareness; no General Awareness.</li>
+            <li><strong>Maths level:</strong> longer and tougher than PGCET; speed and accuracy matter.</li>
+            <li><strong>Good fit if:</strong> you are aiming for NITs and are comfortable with heavier Maths and negative marking.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3 class="subhead" style="margin-top:30px">PGCET vs NIMCET at a glance</h3>
+      <div class="table-wrap">
+        <table class="ledger">
+          <thead>
+            <tr>
+              <th scope="col">Point</th>
+              <th scope="col" class="pg">PGCET MCA</th>
+              <th scope="col" class="nm">NIMCET</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td scope="row">Level</td>
+              <td>Karnataka state-level exam by KEA</td>
+              <td>National-level exam for NITs and participating institutes</td>
+            </tr>
+            <tr>
+              <td scope="row">Seats it opens</td>
+              <td>MCA seats in participating Karnataka colleges and universities</td>
+              <td>MCA seats at NITs and other participating institutes</td>
+            </tr>
+            <tr>
+              <td scope="row">Recent format</td>
+              <td>100 MCQs · 120 minutes · OMR</td>
+              <td>120 MCQs · 120 minutes · CBT</td>
+            </tr>
+            <tr>
+              <td scope="row">Marking</td>
+              <td>+1, no negative marking in 2025–2026</td>
+              <td>+4, −1 in recent pattern</td>
+            </tr>
+            <tr>
+              <td scope="row">Sections</td>
+              <td>Maths, Computer, Analytical, General Awareness, English</td>
+              <td>Maths, Reasoning, English, Computer Awareness</td>
+            </tr>
+            <tr>
+              <td scope="row">Maths demand</td>
+              <td>PUC-level, broad coverage, 25–30 questions in 2024–2026</td>
+              <td>Class 11–12 Maths at higher depth, 50 questions in recent pattern</td>
+            </tr>
+            <tr>
+              <td scope="row">Best reason to pick</td>
+              <td>Karnataka college route; no negative-marking pressure</td>
+              <td>NIT route; stronger Maths; national-level option</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-notes">
+        <p><strong>Not either/or for most students.</strong> The Maths, Reasoning, English and Computer basics overlap heavily. Students who prepare common topics can write both, adding PGCET General Awareness near the PGCET exam.</p>
+        <p><strong>But do not blindly choose both.</strong> Check NIMCET eligibility first; it usually requires Mathematics or Statistics at the qualifying level, plus the minimum aggregate marks. Check the latest NIMCET bulletin.</p>
+      </div>
+      <p class="red-note">
+        <strong>Verify before you plan:</strong> dates, pattern, mode, eligibility and fees can change.
+        Always read the official 2027 PGCET bulletin from KEA and the official 2027 NIMCET bulletin.
+        This page is a study guide, not official notification.
+      </p>
+    </section>
+
+    <!-- 02 Route -->
+    <section id="route" class="block" aria-labelledby="route-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">02</span>
+        <h2 id="route-title">Pick a route</h2>
+        <span class="block-tag">Click one · plan changes below</span>
+      </div>
+      <p class="section-lead">
+        No fixed dates, because the 2027 dates are not announced. The phases run in order, and
+        you move on when the work is done. You can change your route later; your checklist
+        ticks stay saved in this browser.
+      </p>
+
+      <div class="path-grid" role="group" aria-label="Choose an exam route">
+        <button type="button" class="path-btn" data-path="pgcet" aria-pressed="false">
+          <strong>PGCET only</strong>
+          <span>Karnataka state colleges · OMR · no negative marking</span>
+        </button>
+        <button type="button" class="path-btn" data-path="both" aria-pressed="true">
+          <strong>Both</strong>
+          <span>Common prep · add PGCET GA · most flexible</span>
+        </button>
+        <button type="button" class="path-btn" data-path="nimcet" aria-pressed="false">
+          <strong>NIMCET only</strong>
+          <span>NITs and participating institutes · heavier Maths</span>
+        </button>
+      </div>
+
+      <p class="path-summary" id="path-summary" aria-live="polite"></p>
+
+      <ol class="timeline" id="timeline" aria-live="polite"></ol>
+
+      <p class="phase-note">
+        These phases are meant to fit around your schedule. For hour targets and session
+        templates, see the <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/study-plan.md" target="_blank" rel="noopener">study plan ↗</a>.
+      </p>
+    </section>
+
+    <!-- 03 Subjects -->
+    <section id="subjects" class="block" aria-labelledby="subjects-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">03</span>
+        <h2 id="subjects-title">What to study, section by section</h2>
+        <span class="block-tag">Shared core and exam-specific add-ons</span>
+      </div>
+      <p class="section-lead">
+        Maths is the first priority on every route. PGCET adds General Awareness. NIMCET
+        asks deeper Maths and Reasoning. Everything else can be maintained alongside.
+      </p>
+
+      <div class="table-wrap">
+        <table class="ledger subject-table">
+          <thead>
+            <tr>
+              <th scope="col">Section</th>
+              <th scope="col" class="pg">PGCET focus</th>
+              <th scope="col" class="nm">NIMCET focus</th>
+              <th scope="col">When to do it</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td scope="row">Mathematics</td>
+              <td>Algebra and Coordinate Geometry first, then Trigonometry, Probability and Statistics. PUC level.</td>
+              <td>Same Class 11–12 base, then NIMCET-level problem solving and speed.</td>
+              <td>First and daily. Do not wait for a test series to start basics.</td>
+            </tr>
+            <tr>
+              <td scope="row">Analytical Ability / Reasoning</td>
+              <td>Logical Reasoning plus Quantitative Reasoning. <strong>LR = Logical Reasoning</strong>: blood relations, coding, series, clocks, calendars, direction, syllogisms, seating, puzzles. Plus arithmetic word problems.</td>
+              <td>Reasoning section with a similar mix of logical and quantitative problems, at a faster pace.</td>
+              <td>Short regular sessions; easy to improve compared with Maths.</td>
+            </tr>
+            <tr>
+              <td scope="row">Computer Awareness</td>
+              <td>Number systems, data representation, binary arithmetic, OS, networks and architecture basics.</td>
+              <td>Computer Awareness section; BCA/BSc fundamentals are enough as a base.</td>
+              <td>Maintenance mode after one full revision.</td>
+            </tr>
+            <tr>
+              <td scope="row">General Awareness</td>
+              <td>Business and finance is the largest block. Use Sunstar, PYQs and mocks.</td>
+              <td>Not a section. Skip NIMCET-specific GA prep.</td>
+              <td>PGCET-specific phase; last 15 days are useful for revision.</td>
+            </tr>
+            <tr>
+              <td scope="row">English</td>
+              <td>Grammar, vocabulary, comprehension, sentence correction, jumbled paragraphs.</td>
+              <td>English section; vocabulary and comprehension matter.</td>
+              <td>Small daily habit; do not skip just because one ranker did.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-notes">
+        <p><strong>2026 PGCET reality check:</strong> the paper had 30 Maths, 25 Computer, 15 Analytical, 20 General Awareness and 10 English questions. One ranker's memory of “GA is barely 10 marks” is not a safe reason to drop GA.</p>
+      </div>
+    </section>
+
+    <!-- 04 Checklist -->
+    <section id="checklist" class="block" aria-labelledby="checklist-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">04</span>
+        <h2 id="checklist-title">Your checklist</h2>
+        <span class="block-tag">Saved in this browser · no login</span>
+      </div>
+      <p class="section-lead">
+        Tick things as you finish them. The list changes with your selected route, and progress
+        is stored only on this device using your browser's local storage.
+      </p>
+
+      <div class="check-panel">
+        <div class="check-top">
+          <p class="progress-label" id="progress-label">0 of 0 done</p>
+          <button type="button" id="reset-checklist">Reset ticks</button>
+        </div>
+        <progress id="progress" max="100" value="0" aria-labelledby="progress-label">0%</progress>
+
+        <ul class="check-list" id="check-list">
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="target"><span>I know which exam or exams I am targeting, and why.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="eligibility"><span>I checked the eligibility rules in the latest official bulletin. For NIMCET that includes the Maths / Statistics requirement.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="math-basics"><span>I finished Class 9–10 algebra and coordinate basics.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="algebra"><span>I finished Class 11 Algebra basics.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="coordinate"><span>I finished Coordinate Geometry basics.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="computer"><span>I revised Computer Awareness: number systems, data representation, OS, networks and architecture basics.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="english"><span>I have a daily English routine: vocabulary, grammar and one comprehension passage.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="pyq-2024"><span>I solved the 2024 PGCET paper under a 120-minute timer and scored it.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="notes"><span>I made one-page short notes (both sides max) for five chapters.</span></label></li>
+          <li data-paths="pgcet nimcet both"><label><input type="checkbox" data-id="error-log"><span>I keep an error log and review it every week.</span></label></li>
+          <li data-paths="pgcet both"><label><input type="checkbox" data-id="pgcet-pyqs"><span>I solved PGCET 2024–2026 previous year questions and checked the official keys.</span></label></li>
+          <li data-paths="pgcet both"><label><input type="checkbox" data-id="ga"><span>I started PGCET General Awareness revision with Sunstar and PYQs, focusing on business and finance.</span></label></li>
+          <li data-paths="pgcet both"><label><input type="checkbox" data-id="omr"><span>I practiced on the printable 100-question OMR sheet with a blue or black ballpoint pen.</span></label></li>
+          <li data-paths="nimcet both"><label><input type="checkbox" data-id="nimcet-maths"><span>I practice NIMCET-level Maths with negative-marking discipline: skip when unsure.</span></label></li>
+          <li data-paths="nimcet both"><label><input type="checkbox" data-id="nimcet-mock"><span>I solved one full timed NIMCET mock and reviewed every wrong answer.</span></label></li>
+          <li data-paths="both"><label><input type="checkbox" data-id="both-plan"><span>My plan prepares common Maths, Reasoning, English and Computer first, then adds PGCET General Awareness separately.</span></label></li>
+        </ul>
+        <p class="check-note">
+          On a shared or college computer? Ticks are saved only in this browser and may be lost if
+          browsing data is cleared. If JavaScript is off, the full checklist still displays.
+        </p>
+      </div>
+    </section>
+
+    <!-- 05 Resources -->
+    <section id="resources" class="block" aria-labelledby="resources-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">05</span>
+        <h2 id="resources-title">Resource shelf</h2>
+        <span class="block-tag">Small shelf · pick one per subject</span>
+      </div>
+      <p class="section-lead">
+        Summarised from advice shared by PGCET rank holders, the community roadmap PPT and the
+        papers in this repo. Use the PGCET papers and official keys already in the
+        <a href="index.html#papers">prep kit</a>. Paid resources are listed only because
+        students recommended them; we are not affiliated with any of them.
+      </p>
+
+      <div class="resource-grid">
+        <article class="resource">
+          <h4>Maths playlist <span class="tagline">pick one</span></h4>
+          <p>
+            Physics Wallah CBSE Class 11–12 Maths playlist (recommended by a 2026 rank holder)
+            or Dhruvika Academy videos (recommended by a rank 29 holder). Do Class 9–10 basics
+            first if they are shaky. Do not run two playlists together.
+          </p>
+        </article>
+        <article class="resource">
+          <h4>PGCET question book <span class="tagline">optional</span></h4>
+          <p>
+            <em>PGCET M.C.A. Entrance Exam</em> (Sunstar Publications) for PGCET-style practice
+            and previous year questions. Recommended by the community roadmap PPT and a rank 29
+            holder. Use free papers and PDFs first if cost is an issue.
+          </p>
+        </article>
+        <article class="resource">
+          <h4>PGCET previous papers <span class="tagline">free in repo</span></h4>
+          <p>
+            2024, 2025 and 2026 papers with official keys. Solve them timed, then check every
+            wrong answer. The 2024 paper is the recommended first diagnostic.
+          </p>
+        </article>
+        <article class="resource">
+          <h4>Test series <span class="tagline">after basics</span></h4>
+          <p>
+            Buy one test series only after your basics are ready. A 2026 rank holder used the PW
+            NIMCET test series for topic, chapter and unit mocks. Treat its level as harder than
+            PGCET; 60% there is a useful stretch benchmark, not a day-one target.
+          </p>
+        </article>
+        <article class="resource">
+          <h4>Logical Reasoning <span class="tagline">if Hindi is okay</span></h4>
+          <p>
+            Dear Sir videos were recommended for one-week-at-a-time LR topics. If Hindi is not
+            comfortable, use PGCET reasoning previous year questions plus one simple reasoning
+            book. LR is part of Analytical Ability, not a separate exam.
+          </p>
+        </article>
+        <article class="resource">
+          <h4>Computer Awareness <span class="tagline">maintenance</span></h4>
+          <p>
+            Brush up BCA/BSc basics of computer networks, operating systems, data representation
+            and computer architecture. Number systems and data representation alone were about
+            38% of Computer Awareness in 2024–2026.
+          </p>
+        </article>
+        <article class="resource">
+          <h4>General Awareness <span class="tagline">PGCET only</span></h4>
+          <p>
+            Sunstar PGCET MCA book, previous year questions and mock tests. Focus on business and
+            finance. A rank 29 holder did most GA revision in the last 15 days; that is a
+            revision strategy, not a reason to ignore GA earlier if your score is weak.
+          </p>
+        </article>
+        <article class="resource">
+          <h4>NIMCET extra practice <span class="tagline">optional stretch</span></h4>
+          <p>
+            NIMCET question banks on YouTube and NIMCET-level topic questions. Use them after
+            Class 11–12 basics, not as your first step. If you are preparing for NIMCET anyway,
+            they double as PGCET practice for common topics.
+          </p>
+        </article>
+      </div>
+      <div class="table-notes">
+        <p>More free links and official sources: <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/resources.md" target="_blank" rel="noopener">docs/resources.md ↗</a>.</p>
+      </div>
+    </section>
+
+    <!-- 06 Mistakes -->
+    <section id="mistakes" class="block" aria-labelledby="mistakes-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">06</span>
+        <h2 id="mistakes-title">Common mistakes to avoid</h2>
+        <span class="block-tag">What the advice warns against</span>
+      </div>
+      <p class="section-lead">
+        Most of these come from ranker advice and from common ways students waste the months
+        before the exam.
+      </p>
+      <div class="mistakes">
+        <ul>
+          <li><strong>Buying five books or three playlists.</strong> Pick one Maths playlist and one question source. Finish them before adding more.</li>
+          <li><strong>Starting with a NIMCET test series on day one.</strong> It is deliberately harder. Build PUC-level basics first; use NIMCET mocks later.</li>
+          <li><strong>Skipping English or General Awareness because one ranker did.</strong> Their strengths were not yours. Your diagnostic showed both need work.</li>
+          <li><strong>Believing “GA is only 10 marks”.</strong> PGCET had 20 GA questions in 2024, 19 in 2025 and 20 in 2026.</li>
+          <li><strong>Confusing NIMCET with “PGCET for NITs”.</strong> They are separate exams with different patterns, eligibility and marking. Check both bulletins.</li>
+          <li><strong>Joining full coaching by default.</strong> A 2026 rank holder found a test series more useful than coaching because PGCET is not that tough. Use coaching only if you need structure and accountability.</li>
+          <li><strong>Ignoring eligibility and official notifications.</strong> No timetable helps if you miss an application deadline or do not meet the Maths requirement.</li>
+          <li><strong>Not making short notes.</strong> One page per chapter, both sides maximum, makes the last month much easier.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 07 Sources -->
+    <section id="sources" class="block" aria-labelledby="sources-title">
+      <div class="block-head">
+        <span class="qno" aria-hidden="true">07</span>
+        <h2 id="sources-title">Sources and credits</h2>
+        <span class="block-tag">Community advice · not official</span>
+      </div>
+      <p class="section-lead">
+        This roadmap is a summary, not an official document. It combines verified paper data
+        from this repo with advice shared by PGCET rank holders and a community presentation.
+      </p>
+      <div class="table-wrap">
+        <table class="ledger">
+          <thead>
+            <tr>
+              <th scope="col">Source</th>
+              <th scope="col">What it contributed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td scope="row">PGCET MCA Roadmap PPT</td>
+              <td>
+                Akhil M Jain and Vishwa Moorthy S. Exam process, book suggestions (Sunstar basic,
+                Arihant advanced), section weightage and placement overview. We summarise their
+                slides; we do not copy them.
+              </td>
+            </tr>
+            <tr>
+              <td scope="row">2026 PGCET rank 5 holder</td>
+              <td>
+                PW CBSE Class 11–12 Maths playlist, NIMCET question banks, one-page short notes,
+                PW NIMCET test series instead of coaching, Dear Sir for LR, BCA/BSc computer
+                basics.
+              </td>
+            </tr>
+            <tr>
+              <td scope="row">2024 PGCET rank 57 holder</td>
+              <td>
+                Shared the Roadmap PPT and advised using topic-wise videos instead of sticking
+                to one channel. Noted Maths was their weakest section.
+              </td>
+            </tr>
+            <tr>
+              <td scope="row">PGCET rank 29 holder</td>
+              <td>
+                Sunstar PGCET MCA book, mock tests plus 15 years of PGCET questions in the last
+                15 days, Dhruvika Academy Maths videos, and coaching at Success Coaching Academy.
+              </td>
+            </tr>
+            <tr>
+              <td scope="row">This repo's paper analysis</td>
+              <td>
+                Section counts for 2024–2026, official KEA keys, syllabus details and the
+                printable practice OMR sheet. See <a href="index.html#marks">where the marks are</a>
+                and <a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/topic-weights.md" target="_blank" rel="noopener">topic weights ↗</a>.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="red-note">
+        <strong>Advice is experience, not a guarantee.</strong> A rank holder's method worked for
+        their background and strengths. Copy the principles, not every detail. Check the official
+        2027 KEA PGCET bulletin and the official 2027 NIMCET bulletin for final facts.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="foot-grid">
+      <p>
+        <strong>Unofficial study resource.</strong> Not affiliated with the Karnataka Examinations
+        Authority (KEA), the Government of Karnataka, NIMCET organising institutes, NITs or any
+        coaching or publisher. PGCET and NIMCET details here are based on recent patterns and
+        community advice and may change. Always verify exam dates, mode, pattern, eligibility and
+        fees in the official 2027 bulletins.
+      </p>
+      <ul class="foot-links">
+        <li><a href="index.html">Prep kit home ↗</a></li>
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep" target="_blank" rel="noopener">GitHub repo ↗</a></li>
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/study-plan.md" target="_blank" rel="noopener">Study plan ↗</a></li>
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/docs/resources.md" target="_blank" rel="noopener">Free resources ↗</a></li>
+        <li><a href="https://github.com/YousufAIML/karnataka-pgcet-mca-prep/blob/main/NOTICE.md" target="_blank" rel="noopener">Sources &amp; NOTICE ↗</a></li>
+      </ul>
+    </div>
+    <div class="foot-bottom">
+      <span>PGCET vs NIMCET roadmap</span>
+      <span>Community advice · verify official bulletins</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var STORAGE_KEY = "pgcet-roadmap-checklist-v1";
+  var PATH_KEY = "pgcet-roadmap-path-v1";
+
+  var plans = {
+    pgcet: {
+      summary: "<strong>PGCET only.</strong> A good route if you want Karnataka state colleges, prefer the no-negative-marking OMR format, or have limited weekly hours. Focus on PUC-level Maths, Computer, Analytical Ability, English and PGCET General Awareness.",
+      phases: [
+        ["Foundation", "Class 9–10 algebra and coordinate basics first, then Class 11–12 Maths. Cover computer fundamentals and start a small daily English routine."],
+        ["Practice", "Topic-wise questions, then PGCET 2024–2026 previous year papers. Keep an error log and one-page notes per chapter."],
+        ["Mocks", "Full 100-question, 120-minute mocks on the printable OMR sheet. Track section scores and review mistakes."],
+        ["PGCET-specific", "General Awareness revision with Sunstar and PYQs, focusing on business and finance. Practice OMR bubbling and attempt all 100 questions because there is no negative marking."],
+        ["Exam and counselling", "Verify the 2027 KEA bulletin, keep documents ready, and follow option entry and verification steps carefully."]
+      ]
+    },
+    nimcet: {
+      summary: "<strong>NIMCET only.</strong> Choose this if you are aiming for NITs or participating institutes, meet the Maths / Statistics eligibility requirement, and are ready for deeper Maths with negative marking. Keeping PGCET as a backup is still worth considering if eligible.",
+      phases: [
+        ["Foundation", "Class 11–12 Maths to NIMCET depth, plus Reasoning, English and Computer Awareness. Check the Maths / Statistics eligibility rule before going deep."],
+        ["Practice", "NIMCET-level topic questions. Learn to identify when to skip because wrong answers cost one mark."],
+        ["Mocks", "Full timed NIMCET mock series. A 60%+ score is a useful stretch benchmark from community advice once your basics are complete."],
+        ["NIMCET-specific", "Speed and accuracy in Maths and Reasoning, vocabulary and comprehension in English. There is no General Awareness section."],
+        ["Exam and counselling", "Verify the 2027 NIMCET bulletin, admit card and exam-day rules, then follow counselling and document verification."]
+      ]
+    },
+    both: {
+      summary: "<strong>Both exams.</strong> The most flexible route if you have time and meet NIMCET eligibility. Prepare the common core first, add PGCET General Awareness separately, then use NIMCET-level questions as stretch practice. If your weekly hours are low or your Maths base is weak, PGCET only is the safer route to start.",
+      phases: [
+        ["Foundation", "Common core first: Maths, Reasoning, English and Computer Awareness. Do not start two test series or two Maths playlists."],
+        ["Practice", "PGCET 2024–2026 papers first. Add NIMCET-level topic practice as optional stretch once PUC basics are comfortable."],
+        ["Add PGCET-specific work", "General Awareness with Sunstar and PYQs, business and finance first, plus OMR practice on the printable sheet."],
+        ["Add NIMCET-specific work", "NIMCET-level Maths speed and accuracy, negative-marking discipline and full-length mocks."],
+        ["Mocks", "Track PGCET and NIMCET mocks separately. Review the error log after every mock, not just the score."],
+        ["Exam and counselling", "Verify both 2027 official bulletins and keep documents ready. Exam dates may be close, so confirm the schedule early."]
+      ]
+    }
+  };
+
+  var pathButtons = Array.prototype.slice.call(document.querySelectorAll(".path-btn"));
+  var summaryEl = document.getElementById("path-summary");
+  var timelineEl = document.getElementById("timeline");
+  var checkItems = Array.prototype.slice.call(document.querySelectorAll("#check-list li"));
+  var progressEl = document.getElementById("progress");
+  var progressLabel = document.getElementById("progress-label");
+  var resetBtn = document.getElementById("reset-checklist");
+  var currentPath = "both";
+
+  function safeRead(key) {
+    try { return window.localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function safeWrite(key, value) {
+    try { window.localStorage.setItem(key, value); } catch (e) { /* storage unavailable */ }
+  }
+  function safeRemove(key) {
+    try { window.localStorage.removeItem(key); } catch (e) { /* storage unavailable */ }
+  }
+
+  function readTicks() {
+    var raw = safeRead(STORAGE_KEY);
+    if (!raw) return {};
+    try {
+      var parsed = JSON.parse(raw);
+      return parsed && typeof parsed === "object" ? parsed : {};
+    } catch (e) {
+      return {};
+    }
+  }
+  function writeTicks(ticks) {
+    safeWrite(STORAGE_KEY, JSON.stringify(ticks));
+  }
+
+  function setPath(path) {
+    if (!plans[path]) path = "both";
+    currentPath = path;
+    pathButtons.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-path") === path ? "true" : "false");
+    });
+
+    summaryEl.innerHTML = plans[path].summary;
+    timelineEl.innerHTML = "";
+    plans[path].phases.forEach(function (phase) {
+      var li = document.createElement("li");
+      var wrap = document.createElement("div");
+      var h4 = document.createElement("h4");
+      h4.textContent = phase[0];
+      var p = document.createElement("p");
+      p.textContent = phase[1];
+      wrap.appendChild(h4);
+      wrap.appendChild(p);
+      li.appendChild(wrap);
+      timelineEl.appendChild(li);
+    });
+
+    checkItems.forEach(function (item) {
+      var paths = (item.getAttribute("data-paths") || "").split(/\s+/);
+      var visible = paths.indexOf(path) !== -1;
+      item.hidden = !visible;
+      var input = item.querySelector("input[type=checkbox]");
+      if (input) input.disabled = !visible;
+    });
+
+    updateProgress();
+    safeWrite(PATH_KEY, path);
+  }
+
+  function visibleInputs() {
+    return checkItems.filter(function (item) { return !item.hidden; })
+      .map(function (item) { return item.querySelector("input[type=checkbox]"); })
+      .filter(Boolean);
+  }
+
+  function updateProgress() {
+    var visible = visibleInputs();
+    var done = visible.filter(function (input) { return input.checked; }).length;
+    var total = visible.length;
+    var pct = total ? Math.round((done / total) * 100) : 0;
+    progressEl.value = pct;
+    progressEl.textContent = pct + "%";
+    progressLabel.textContent = done + " of " + total + " done";
+  }
+
+  pathButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      setPath(btn.getAttribute("data-path"));
+    });
+  });
+
+  var ticks = readTicks();
+  checkItems.forEach(function (item) {
+    var input = item.querySelector("input[type=checkbox]");
+    if (!input) return;
+    var id = input.getAttribute("data-id");
+    input.checked = !!ticks[id];
+    input.addEventListener("change", function () {
+      var next = readTicks();
+      if (input.checked) next[id] = true;
+      else delete next[id];
+      writeTicks(next);
+      updateProgress();
+    });
+  });
+
+  resetBtn.addEventListener("click", function () {
+    var confirmed = window.confirm("Clear all checklist ticks on this device?");
+    if (!confirmed) return;
+    checkItems.forEach(function (item) {
+      var input = item.querySelector("input[type=checkbox]");
+      if (input) input.checked = false;
+    });
+    safeRemove(STORAGE_KEY);
+    updateProgress();
+  });
+
+  var savedPath = safeRead(PATH_KEY);
+  setPath(plans[savedPath] ? savedPath : "both");
+})();
+</script>
+
+</body>
+</html>
