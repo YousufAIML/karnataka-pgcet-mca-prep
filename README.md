@@ -133,7 +133,7 @@ Not sure? Pick **Standard** — you can stop early or add hours later.
 ├── docs/
 │   ├── index.html          GitHub Pages landing page (yousufaiml.github.io/karnataka-pgcet-mca-prep)
 │   ├── roadmap.html        interactive PGCET vs NIMCET roadmap, route picker and checklist
-│   ├── community-tips.md   rank holder advice with context, credit and paper fact-checks
+│   ├── community-tips.md   generalised rank holder advice and paper fact-checks
 │   ├── exam-pattern.md     verified pattern, old vs new
 │   ├── topic-weights.md    real section and topic counts
 │   ├── study-plan.md       block-based plan, no dates
